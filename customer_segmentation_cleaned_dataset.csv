@@ -1,0 +1,501 @@
+Customer_ID,Customer_Name,Age,Gender,City_Region,Occupation,Income_Level,Customer_Segment,Product_Category,Product_Name,Purchase_Frequency,Average_Order_Value,Total_Spending,Payment_Method,Purchase_Channel,Last_Purchase_Date,Customer_Loyalty_Status,Discount_Usage,Customer_Satisfaction_Score
+CUST0001,Dhanuk Ghosh,60,Male,Mumbai,Manager,1327150,Frequent Buyer,Fashion,Jacket,24,3011.13,89929.25,Net Banking,Online,2025-08-01,None,Yes,2.6
+CUST0002,Charvi Lata,33,Male,Mumbai,Business Owner,2059593,High Value,Fashion,T-Shirt,19,7315.67,183696.65,Credit Card,Mobile App,2025-10-26,Bronze,No,2.9
+CUST0003,Raunak Bhandari,41,Male,Pune,Designer,705657,Regular,Home & Kitchen,Vacuum Cleaner,20,6980.76,115331.97,Cash,Mobile App,2026-03-28,None,Yes,3.9
+CUST0004,Mohanlal Tak,60,Female,Bangalore,Doctor,492201,At-Risk,Fashion,Jeans,3,21455.28,84955.84,Cash,Offline,2025-10-10,Bronze,Yes,3.4
+CUST0005,Kiara Keer,33,Female,Pune,Student,1326811,Frequent Buyer,Fashion,T-Shirt,13,7113.72,125329.88,Net Banking,Online,2025-06-14,Bronze,Yes,3.1
+CUST0006,Yashvi Khatri,22,Female,Kolkata,Manager,577615,Regular,Fashion,Jeans,7,16558.25,120240.28,Cash,Online,2026-01-15,Silver,Yes,4.4
+CUST0007,Yashvi Handa,54,Female,Kolkata,Designer,1818323,High Value,Fashion,Jacket,17,12591.14,268304.33,UPI,Online,2025-07-13,Silver,No,4.0
+CUST0008,Vihaan Mallick,44,Female,Ahmedabad,Manager,348154,At-Risk,Electronics,Headphones,25,16203.56,351184.34,Cash,Online,2025-10-10,Gold,No,4.9
+CUST0009,Jivika Dada,31,Male,Hyderabad,Business Owner,941054,Frequent Buyer,Home & Kitchen,Cookware,18,23860.74,581302.22,UPI,Mobile App,2025-12-16,None,Yes,2.8
+CUST0010,Damini Aurora,43,Female,Bangalore,Engineer,1310288,Frequent Buyer,Groceries,Organic Rice,3,18431.74,71309.49,Net Banking,Online,2026-03-26,None,Yes,3.2
+CUST0011,Alia Sachar,58,Female,Bangalore,Business Owner,1607432,High Value,Beauty,Perfume,15,22540.55,362077.31,Credit Card,Online,2026-04-28,Bronze,Yes,4.0
+CUST0012,Saanvi Aggarwal,34,Male,Mumbai,Doctor,546934,Regular,Fashion,Sneakers,2,21561.07,36331.02,Credit Card,Offline,2025-06-22,None,Yes,3.8
+CUST0013,Aaryahi Tripathi,56,Female,Bangalore,Analyst,2007333,High Value,Fashion,Sneakers,4,16645.08,67417.8,Cash,Offline,2026-05-03,Gold,Yes,3.5
+CUST0014,Nishith Brahmbhatt,41,Male,Bangalore,Business Owner,1097793,Frequent Buyer,Groceries,Coffee,5,10836.1,52399.43,Credit Card,Online,2025-10-16,Gold,Yes,4.1
+CUST0015,Aayush Kalita,54,Male,Pune,Business Owner,997559,Frequent Buyer,Beauty,Shampoo,16,5736.81,95517.81,UPI,Online,2025-11-17,Gold,No,3.2
+CUST0016,Yuvaan Baral,49,Female,Kolkata,Analyst,949264,Frequent Buyer,Fashion,Jeans,7,24233.38,194656.01,Net Banking,Online,2025-12-21,Gold,Yes,4.0
+CUST0017,Tiya Srivastava,52,Male,Mumbai,Doctor,1079406,Frequent Buyer,Electronics,Smartphone,22,21614.57,495618.57,Net Banking,Online,2025-08-07,Gold,Yes,3.5
+CUST0018,Heer Solanki,57,Female,Hyderabad,Business Owner,1617782,High Value,Fashion,Jeans,13,3706.52,57209.79,Cash,Offline,2026-04-23,Gold,No,4.1
+CUST0019,Rania Loyal,56,Male,Pune,Business Owner,2421834,High Value,Home & Kitchen,Cookware,12,22081.17,351769.51,Debit Card,Offline,2026-03-11,None,No,4.0
+CUST0020,Nitya Barman,53,Male,Hyderabad,Doctor,863257,Regular,Home & Kitchen,Mixer,4,18689.21,66777.95,Debit Card,Mobile App,2026-02-12,Bronze,Yes,4.2
+CUST0021,Seher Shan,36,Female,Hyderabad,Engineer,687127,Regular,Beauty,Perfume,2,586.87,1482.05,Debit Card,Online,2025-10-16,None,Yes,2.8
+CUST0022,Nirvi Krishnamurthy,29,Male,Chennai,Student,2102656,High Value,Fashion,Sneakers,10,9433.96,128287.97,UPI,Offline,2026-02-12,Silver,Yes,3.4
+CUST0023,Shanaya Bawa,55,Female,Delhi,Business Owner,981581,Frequent Buyer,Fashion,T-Shirt,1,4894.34,6630.33,Cash,Mobile App,2026-01-23,Bronze,Yes,4.5
+CUST0024,Kismat Sangha,26,Female,Mumbai,Analyst,1232954,Frequent Buyer,Fashion,T-Shirt,12,7977.18,122262.15,Credit Card,Online,2026-05-18,Silver,No,3.3
+CUST0025,Mehul Dugal,24,Female,Chennai,Designer,1688943,High Value,Electronics,Smartphone,9,4874.91,60437.6,Debit Card,Online,2026-04-05,None,No,4.3
+CUST0026,Miraya Divan,40,Female,Pune,Designer,1097248,Frequent Buyer,Home & Kitchen,Mixer,23,11183.41,286014.6,Net Banking,Mobile App,2025-06-21,Silver,No,3.6
+CUST0027,Anahi Kothari,41,Female,Pune,Manager,2427025,High Value,Home & Kitchen,Air Fryer,11,10358.81,111370.93,Credit Card,Online,2025-10-27,None,Yes,4.0
+CUST0028,Vanya Chhabra,39,Female,Mumbai,Manager,1503403,High Value,Fashion,T-Shirt,19,15363.21,289959.71,Cash,Offline,2025-06-19,Silver,No,4.5
+CUST0029,Tushar Raj,30,Male,Hyderabad,Teacher,691694,Regular,Fashion,Jeans,8,20260.79,143999.49,UPI,Online,2025-09-29,Gold,No,3.5
+CUST0030,Myra Vohra,60,Male,Kolkata,Analyst,1976265,High Value,Fashion,Jacket,21,17346.75,486533.21,UPI,Offline,2026-02-07,Silver,No,2.6
+CUST0031,Pari Bala,35,Male,Ahmedabad,Student,2248854,High Value,Groceries,Protein Bars,25,22339.94,652098.04,Net Banking,Offline,2025-08-23,None,Yes,4.4
+CUST0032,Ryan Soman,50,Female,Hyderabad,Business Owner,1463128,Frequent Buyer,Groceries,Coffee,21,6361.52,142131.59,Debit Card,Online,2026-01-11,Bronze,No,4.7
+CUST0033,Shaan Saraf,25,Male,Delhi,Business Owner,1906566,High Value,Fashion,Jacket,3,10664.26,31945.71,Cash,Offline,2026-04-29,Silver,No,3.5
+CUST0034,Tarini Sawhney,57,Male,Kolkata,Analyst,324729,At-Risk,Home & Kitchen,Vacuum Cleaner,25,10054.67,335570.82,Cash,Mobile App,2025-08-24,Silver,No,3.0
+CUST0035,Drishya Dey,47,Female,Mumbai,Designer,1709829,High Value,Beauty,Lipstick,15,23028.77,479608.63,Net Banking,Online,2025-11-10,Gold,Yes,4.1
+CUST0036,Vidur Mane,28,Female,Delhi,Engineer,1391174,Frequent Buyer,Beauty,Perfume,7,11640.13,81684.64,Cash,Offline,2025-10-27,Bronze,Yes,3.7
+CUST0037,Himmat Kulkarni,54,Male,Chennai,Business Owner,587806,Regular,Electronics,Smartphone,8,5384.34,34986.49,Credit Card,Online,2026-03-27,None,Yes,3.9
+CUST0038,Nirvaan Bhavsar,33,Female,Hyderabad,Teacher,1003758,Frequent Buyer,Groceries,Organic Rice,25,20572.88,709163.87,UPI,Mobile App,2026-05-17,Bronze,No,3.5
+CUST0039,Hiran Saraf,32,Male,Bangalore,Doctor,1564929,High Value,Groceries,Organic Rice,19,19674.57,376927.83,Cash,Mobile App,2025-11-22,Gold,No,2.5
+CUST0040,Anaya Lalla,46,Female,Pune,Designer,1819126,High Value,Beauty,Lipstick,14,4815.36,75036.18,Debit Card,Mobile App,2025-08-28,None,No,3.6
+CUST0041,Hiran Dani,57,Female,Chennai,Business Owner,663490,Regular,Home & Kitchen,Air Fryer,8,18886.67,172534.99,Cash,Offline,2026-05-16,None,No,3.0
+CUST0042,Raunak Chokshi,33,Female,Hyderabad,Teacher,1472972,Frequent Buyer,Groceries,Protein Bars,18,748.7,18447.28,UPI,Online,2025-11-03,None,Yes,4.2
+CUST0043,Yashvi Biswas,51,Female,Mumbai,Doctor,1534113,High Value,Fashion,T-Shirt,23,6460.98,178081.72,Debit Card,Offline,2025-08-20,Bronze,No,5.0
+CUST0044,Faiyaz Goswami,55,Female,Chennai,Analyst,1436305,Frequent Buyer,Home & Kitchen,Vacuum Cleaner,8,3456.07,25313.66,UPI,Mobile App,2025-08-29,Silver,Yes,3.0
+CUST0045,Ira Kadakia,50,Female,Hyderabad,Doctor,1114188,Frequent Buyer,Home & Kitchen,Cookware,12,4896.32,47503.45,Net Banking,Online,2026-01-10,Gold,Yes,3.9
+CUST0046,Onkar Vohra,28,Female,Pune,Engineer,1492605,Frequent Buyer,Beauty,Shampoo,15,8847.3,183046.03,Debit Card,Offline,2026-04-02,Gold,No,3.7
+CUST0047,Eshani Hayre,56,Male,Delhi,Student,1574378,High Value,Electronics,Laptop,4,14172.79,59508.96,Net Banking,Mobile App,2026-02-04,None,No,4.8
+CUST0048,Siya Jani,39,Female,Hyderabad,Engineer,716215,Regular,Fashion,Jacket,9,16680.49,134246.39,Credit Card,Mobile App,2026-04-22,Silver,Yes,3.5
+CUST0049,Tarini Biswas,58,Female,Hyderabad,Engineer,1270881,Frequent Buyer,Home & Kitchen,Vacuum Cleaner,23,21560.36,417888.95,Credit Card,Offline,2025-07-14,Silver,No,2.8
+CUST0050,Aniruddh Bawa,34,Male,Hyderabad,Student,599514,Regular,Electronics,Laptop,10,15078.58,195198.88,Debit Card,Offline,2026-03-28,None,No,4.2
+CUST0051,Kismat Halder,37,Female,Ahmedabad,Doctor,467188,At-Risk,Beauty,Perfume,20,6634.01,113414.52,Net Banking,Mobile App,2026-05-20,Bronze,Yes,4.4
+CUST0052,Damini Choudhary,31,Female,Ahmedabad,Manager,1061220,Frequent Buyer,Groceries,Coffee,21,20449.0,593227.45,Cash,Offline,2025-11-02,Bronze,No,4.2
+CUST0053,Seher Majumdar,30,Female,Kolkata,Analyst,1508873,High Value,Beauty,Face Serum,15,2657.46,37926.18,UPI,Offline,2025-09-09,Gold,No,3.5
+CUST0054,Samiha Butala,32,Female,Ahmedabad,Analyst,516475,Regular,Fashion,Jeans,18,3709.82,64961.6,Cash,Online,2026-05-16,Silver,Yes,3.3
+CUST0055,Romil Divan,20,Female,Pune,Business Owner,775890,Regular,Beauty,Face Serum,21,20887.51,482073.94,Debit Card,Mobile App,2025-06-03,Bronze,No,4.6
+CUST0056,Shlok Ram,50,Male,Ahmedabad,Student,1908876,High Value,Fashion,Jacket,3,7268.06,27778.61,Cash,Offline,2025-09-13,Bronze,Yes,3.2
+CUST0057,Nehmat Desai,39,Female,Delhi,Analyst,2331475,High Value,Home & Kitchen,Vacuum Cleaner,18,19190.38,354520.56,Debit Card,Online,2025-06-07,Silver,No,3.1
+CUST0058,Kimaya Sabharwal,46,Male,Chennai,Analyst,1898999,High Value,Beauty,Lipstick,16,24138.2,338223.59,Net Banking,Offline,2026-04-09,None,Yes,3.8
+CUST0059,Manikya Thakur,49,Male,Delhi,Designer,947437,Frequent Buyer,Electronics,Smartwatch,9,8794.75,96219.88,UPI,Offline,2025-06-19,None,No,4.1
+CUST0060,Samar Gade,51,Male,Pune,Business Owner,1505354,High Value,Fashion,Sneakers,14,24469.27,430343.63,UPI,Offline,2026-03-06,Bronze,Yes,2.6
+CUST0061,Samarth Dugal,23,Female,Chennai,Teacher,2106431,High Value,Fashion,Jacket,17,10595.27,217779.03,Credit Card,Online,2026-03-02,Gold,No,4.0
+CUST0062,Priyansh Chanda,35,Female,Delhi,Business Owner,2234202,High Value,Home & Kitchen,Air Fryer,9,16837.6,202962.22,Cash,Offline,2025-06-18,Silver,Yes,3.6
+CUST0063,Ojas Kapadia,42,Female,Kolkata,Manager,2216108,High Value,Home & Kitchen,Cookware,13,21406.72,240438.04,Cash,Mobile App,2025-11-28,Bronze,No,2.6
+CUST0064,Faiyaz Kohli,45,Female,Mumbai,Engineer,2383425,High Value,Home & Kitchen,Cookware,20,20147.33,375305.56,Credit Card,Mobile App,2026-01-22,Silver,Yes,4.8
+CUST0065,Jayesh Raval,22,Female,Ahmedabad,Engineer,1830338,High Value,Fashion,Sneakers,10,8504.62,89239.14,Credit Card,Online,2025-08-27,Bronze,No,4.6
+CUST0066,Vaibhav Comar,36,Female,Hyderabad,Teacher,783056,Regular,Beauty,Face Serum,5,18976.71,88751.11,Cash,Mobile App,2025-11-24,Gold,No,2.5
+CUST0067,Kartik Sidhu,54,Male,Ahmedabad,Teacher,1399584,Frequent Buyer,Groceries,Coffee,21,23537.15,427556.12,Credit Card,Offline,2026-05-18,Bronze,Yes,4.1
+CUST0068,Suhana Mangat,60,Female,Hyderabad,Designer,789374,Regular,Fashion,Sneakers,2,7956.93,17434.82,UPI,Online,2025-08-28,Silver,No,3.6
+CUST0069,Aniruddh Savant,54,Female,Delhi,Designer,715326,Regular,Beauty,Shampoo,9,1301.55,11975.38,Cash,Offline,2026-01-30,Bronze,Yes,5.0
+CUST0070,Diya Magar,43,Female,Mumbai,Designer,1457130,Frequent Buyer,Fashion,Sneakers,15,2746.0,38193.98,Net Banking,Online,2026-05-05,Bronze,Yes,5.0
+CUST0071,Jivin Doctor,56,Male,Pune,Business Owner,1205765,Frequent Buyer,Fashion,Jeans,25,4115.08,137887.96,UPI,Offline,2026-03-17,Silver,No,4.5
+CUST0072,Zeeshan Seshadri,27,Male,Delhi,Engineer,1802577,High Value,Fashion,Jeans,1,4769.03,3965.16,Cash,Mobile App,2026-04-02,Gold,No,3.6
+CUST0073,Uthkarsh Sandhu,43,Male,Ahmedabad,Business Owner,481886,At-Risk,Groceries,Protein Bars,15,16261.85,199701.3,Cash,Offline,2025-10-24,Gold,No,4.3
+CUST0074,Anvi Din,48,Male,Pune,Teacher,922157,Frequent Buyer,Electronics,Laptop,9,15795.78,163659.59,Debit Card,Offline,2025-07-29,Bronze,No,3.8
+CUST0075,Madhup Bhardwaj,47,Male,Pune,Business Owner,2103844,High Value,Beauty,Lipstick,14,8803.82,132139.97,Cash,Mobile App,2026-04-12,Bronze,No,3.3
+CUST0076,Lagan Basu,36,Female,Delhi,Analyst,581577,Regular,Electronics,Smartphone,3,11080.97,41445.71,Debit Card,Online,2025-08-19,Gold,No,4.2
+CUST0077,Farhan Bains,46,Female,Kolkata,Engineer,1506405,High Value,Groceries,Protein Bars,12,3038.21,40266.52,Credit Card,Mobile App,2025-09-26,Silver,Yes,3.4
+CUST0078,Prerak Varughese,55,Female,Pune,Manager,1248579,Frequent Buyer,Beauty,Face Serum,20,23262.57,603745.8,Debit Card,Online,2026-02-27,Bronze,No,4.8
+CUST0079,Nitya Sarin,42,Male,Delhi,Student,1981011,High Value,Electronics,Laptop,24,16012.71,314513.04,Net Banking,Online,2025-11-19,None,No,3.4
+CUST0080,Raunak Bahri,43,Female,Chennai,Doctor,520657,Regular,Fashion,Jacket,25,15637.04,470823.94,Debit Card,Offline,2025-06-26,None,No,4.0
+CUST0081,Urvi Kari,46,Female,Bangalore,Doctor,1747759,High Value,Beauty,Face Serum,10,17116.34,197844.44,Net Banking,Mobile App,2025-12-24,Gold,Yes,3.5
+CUST0082,Pranay Vyas,58,Male,Mumbai,Business Owner,1564244,High Value,Fashion,Jacket,25,6760.23,168477.34,UPI,Offline,2025-10-22,Silver,Yes,3.5
+CUST0083,Neysa Setty,34,Female,Pune,Designer,477428,At-Risk,Beauty,Face Serum,15,23068.48,455809.87,Net Banking,Offline,2025-08-10,None,No,3.2
+CUST0084,Nehmat Kata,45,Male,Chennai,Student,2229786,High Value,Home & Kitchen,Mixer,14,21189.87,280635.64,Net Banking,Offline,2025-09-04,Gold,No,4.7
+CUST0085,Dharmajan Vyas,41,Male,Chennai,Student,620358,Regular,Groceries,Organic Rice,17,12993.83,296784.43,Debit Card,Offline,2025-07-04,Silver,Yes,2.8
+CUST0086,Miraya Krishna,36,Male,Delhi,Student,616054,Regular,Fashion,T-Shirt,15,18983.92,357636.06,Cash,Mobile App,2025-08-14,Bronze,No,2.9
+CUST0087,Divij Batta,24,Female,Ahmedabad,Manager,1452064,Frequent Buyer,Groceries,Organic Rice,12,12929.75,153022.77,Cash,Online,2026-05-01,Bronze,No,2.7
+CUST0088,Yashvi Gill,25,Female,Ahmedabad,Engineer,2186319,High Value,Groceries,Olive Oil,11,15322.64,185542.22,UPI,Offline,2026-04-08,Bronze,Yes,3.8
+CUST0089,Nehmat Warrior,31,Male,Bangalore,Analyst,2143068,High Value,Groceries,Olive Oil,12,9634.87,112119.38,Cash,Offline,2025-06-17,Gold,No,2.7
+CUST0090,Divij Chakrabarti,26,Female,Hyderabad,Manager,930711,Frequent Buyer,Home & Kitchen,Mixer,19,16758.5,429870.77,Debit Card,Mobile App,2025-06-07,None,Yes,4.0
+CUST0091,Khushi Rastogi,25,Female,Kolkata,Teacher,836005,Regular,Groceries,Organic Rice,21,16926.17,392804.86,UPI,Offline,2025-12-23,Silver,Yes,3.4
+CUST0092,Badal Bhatt,51,Male,Bangalore,Student,949887,Frequent Buyer,Electronics,Headphones,4,12938.4,58163.93,Net Banking,Online,2025-06-26,Bronze,Yes,4.0
+CUST0093,Kartik Kadakia,29,Male,Delhi,Student,2135735,High Value,Electronics,Smartwatch,12,17070.89,193075.48,Cash,Mobile App,2026-01-05,None,Yes,3.8
+CUST0094,Vivaan Swamy,39,Female,Bangalore,Teacher,2147999,High Value,Beauty,Perfume,25,9855.87,275096.03,Credit Card,Online,2025-07-25,Silver,No,2.6
+CUST0095,Priyansh Rout,50,Female,Pune,Doctor,1495640,Frequent Buyer,Electronics,Laptop,9,11508.32,114762.17,Cash,Online,2026-02-06,None,No,4.8
+CUST0096,Sana Chauhan,46,Male,Kolkata,Teacher,1288924,Frequent Buyer,Beauty,Face Serum,12,6001.2,71381.46,UPI,Mobile App,2025-07-02,Bronze,Yes,2.8
+CUST0097,Adira Mani,38,Female,Delhi,Analyst,2181570,High Value,Groceries,Organic Rice,3,965.6,2692.27,Credit Card,Mobile App,2025-07-23,None,Yes,4.4
+CUST0098,Oorja Bhalla,35,Female,Pune,Engineer,1300087,Frequent Buyer,Beauty,Shampoo,3,3216.02,12958.19,Net Banking,Mobile App,2026-05-22,Silver,Yes,3.2
+CUST0099,Riaan Dutt,20,Female,Bangalore,Designer,1085651,Frequent Buyer,Electronics,Headphones,3,23858.39,80625.79,Net Banking,Mobile App,2026-05-20,None,No,2.6
+CUST0100,Onkar Krishna,44,Female,Hyderabad,Engineer,1797760,High Value,Electronics,Headphones,8,18457.06,173784.91,Net Banking,Mobile App,2025-12-11,Silver,Yes,3.4
+CUST0101,Tarini Mall,41,Male,Ahmedabad,Analyst,1064529,Frequent Buyer,Fashion,Sneakers,23,19516.66,482373.34,Debit Card,Online,2026-05-08,Silver,Yes,3.3
+CUST0102,Arnav Kumer,39,Female,Ahmedabad,Manager,453598,At-Risk,Fashion,Jeans,12,21622.39,215017.13,Debit Card,Offline,2026-03-28,Bronze,No,4.7
+CUST0103,Jiya Balasubramanian,48,Female,Chennai,Student,2381227,High Value,Beauty,Perfume,17,7034.66,101599.04,Cash,Online,2025-10-22,Silver,No,3.3
+CUST0104,Raghav Saxena,25,Female,Hyderabad,Manager,2170306,High Value,Groceries,Coffee,6,17399.24,105536.29,UPI,Mobile App,2025-12-01,None,No,4.1
+CUST0105,Nirvaan Sahota,23,Male,Kolkata,Teacher,2452038,High Value,Fashion,Sneakers,5,21292.4,128484.02,Cash,Online,2026-03-27,Gold,Yes,4.4
+CUST0106,Aaina Garg,43,Female,Kolkata,Engineer,943566,Frequent Buyer,Beauty,Perfume,12,11376.51,115512.25,Credit Card,Mobile App,2025-11-24,None,No,4.1
+CUST0107,Divij Bhat,35,Male,Mumbai,Student,2393142,High Value,Groceries,Coffee,18,3385.14,77078.34,Cash,Online,2025-07-21,Bronze,No,3.0
+CUST0108,Rohan Apte,28,Male,Ahmedabad,Student,2166931,High Value,Electronics,Headphones,22,9011.92,166334.77,Net Banking,Offline,2025-12-28,Silver,Yes,4.5
+CUST0109,Mannat Gulati,52,Male,Pune,Business Owner,882491,Regular,Fashion,T-Shirt,1,9341.96,10681.28,Cash,Mobile App,2026-03-25,Gold,Yes,3.3
+CUST0110,Jiya Madan,50,Female,Kolkata,Doctor,825658,Regular,Home & Kitchen,Mixer,15,11912.91,198424.29,Credit Card,Mobile App,2025-07-07,Silver,Yes,3.6
+CUST0111,Divyansh Sur,23,Male,Delhi,Manager,990621,Frequent Buyer,Fashion,Jeans,23,6024.02,189607.64,Net Banking,Offline,2026-04-20,Bronze,Yes,4.1
+CUST0112,Parinaaz Vohra,55,Female,Delhi,Manager,691867,Regular,Groceries,Olive Oil,19,23569.37,399685.01,Net Banking,Mobile App,2025-07-25,Bronze,Yes,4.6
+CUST0113,Biju Raj,21,Male,Mumbai,Manager,1184194,Frequent Buyer,Groceries,Coffee,20,16155.28,355035.81,Net Banking,Offline,2025-07-06,Bronze,No,3.1
+CUST0114,Keya Anne,45,Female,Ahmedabad,Doctor,551293,Regular,Fashion,T-Shirt,14,12364.15,159668.08,Net Banking,Online,2025-12-21,Bronze,No,4.9
+CUST0115,Kashvi Soni,28,Female,Pune,Teacher,1313922,Frequent Buyer,Beauty,Face Serum,9,11515.1,91668.71,UPI,Offline,2025-11-15,None,Yes,4.9
+CUST0116,Jayesh Vig,30,Female,Chennai,Business Owner,968330,Frequent Buyer,Beauty,Shampoo,16,22037.35,387301.02,UPI,Offline,2025-09-14,None,Yes,3.0
+CUST0117,Navya Tak,42,Male,Mumbai,Manager,2375736,High Value,Groceries,Coffee,10,13648.92,178569.29,Cash,Online,2026-01-15,Bronze,No,3.4
+CUST0118,Nayantara Behl,45,Male,Bangalore,Teacher,1510483,High Value,Electronics,Smartwatch,17,11533.68,221545.18,Net Banking,Mobile App,2025-07-22,Gold,Yes,4.9
+CUST0119,Tanya Venkataraman,45,Female,Chennai,Teacher,905101,Frequent Buyer,Fashion,T-Shirt,17,1486.25,20802.93,Debit Card,Offline,2025-09-07,None,Yes,4.0
+CUST0120,Anaya Kari,52,Male,Chennai,Teacher,981582,Frequent Buyer,Beauty,Perfume,19,8741.15,215403.78,Net Banking,Offline,2025-06-02,Bronze,No,4.5
+CUST0121,Parinaaz Chand,43,Female,Pune,Designer,1590494,High Value,Electronics,Smartwatch,9,24193.23,276472.53,Net Banking,Mobile App,2026-02-03,Gold,No,2.9
+CUST0122,Anya Comar,60,Female,Delhi,Business Owner,432416,At-Risk,Groceries,Organic Rice,7,963.97,6668.27,Credit Card,Offline,2025-06-11,Silver,No,3.8
+CUST0123,Anahi Ramesh,59,Female,Mumbai,Student,2475515,High Value,Fashion,Jeans,22,12220.09,275857.38,Credit Card,Offline,2025-08-31,Bronze,No,4.2
+CUST0124,Neelofar Zachariah,36,Female,Bangalore,Business Owner,1470237,Frequent Buyer,Groceries,Protein Bars,8,23566.4,261936.99,Debit Card,Mobile App,2026-02-13,None,No,3.7
+CUST0125,Tushar Saran,55,Female,Hyderabad,Doctor,1892552,High Value,Beauty,Perfume,25,20213.09,492325.98,Debit Card,Mobile App,2026-04-20,Bronze,No,4.1
+CUST0126,Purab Srivastava,50,Male,Bangalore,Manager,1439263,Frequent Buyer,Fashion,Sneakers,20,18651.83,351985.86,UPI,Mobile App,2025-09-01,Silver,Yes,2.6
+CUST0127,Anahi Singh,46,Female,Ahmedabad,Doctor,876578,Regular,Electronics,Laptop,14,16495.87,306780.93,Cash,Offline,2025-07-01,Silver,No,3.3
+CUST0128,Adah Issac,23,Male,Bangalore,Engineer,1034274,Frequent Buyer,Beauty,Lipstick,2,24930.71,51765.96,Cash,Online,2026-01-02,Gold,Yes,3.2
+CUST0129,Shlok Sachdeva,58,Male,Chennai,Manager,2205678,High Value,Groceries,Coffee,5,21350.96,115381.92,Credit Card,Online,2025-12-12,Silver,No,4.1
+CUST0130,Vardaniya Chaudry,31,Male,Chennai,Manager,1110177,Frequent Buyer,Fashion,T-Shirt,14,13124.38,156555.44,UPI,Online,2026-03-20,None,No,4.8
+CUST0131,Khushi Kata,20,Female,Kolkata,Business Owner,2173744,High Value,Home & Kitchen,Vacuum Cleaner,10,14770.29,168931.71,Debit Card,Mobile App,2025-11-27,Silver,Yes,4.2
+CUST0132,Pihu Sem,49,Female,Delhi,Designer,2407723,High Value,Home & Kitchen,Mixer,21,22945.19,470777.33,Net Banking,Online,2026-02-07,Silver,No,2.9
+CUST0133,Aniruddh Kannan,58,Female,Kolkata,Analyst,1216084,Frequent Buyer,Fashion,Sneakers,17,11445.33,237815.81,UPI,Mobile App,2026-04-03,Gold,Yes,3.9
+CUST0134,Navya Buch,29,Male,Chennai,Analyst,787545,Regular,Fashion,T-Shirt,3,22522.79,72115.02,UPI,Offline,2026-03-24,None,No,3.9
+CUST0135,Anika Bhandari,55,Female,Hyderabad,Engineer,1960729,High Value,Home & Kitchen,Mixer,24,5838.58,118240.73,Cash,Offline,2025-06-06,Gold,Yes,4.8
+CUST0136,Amani Krish,24,Female,Mumbai,Manager,2014912,High Value,Fashion,Jacket,25,16217.36,501754.46,Cash,Offline,2025-11-16,None,No,3.4
+CUST0137,Nitya Luthra,54,Male,Chennai,Doctor,1048572,Frequent Buyer,Groceries,Coffee,17,3620.0,85370.42,UPI,Online,2025-12-29,None,No,3.8
+CUST0138,Mishti Shan,34,Male,Ahmedabad,Teacher,950626,Frequent Buyer,Home & Kitchen,Cookware,24,19254.5,378619.13,Cash,Mobile App,2026-05-22,Silver,Yes,2.7
+CUST0139,Seher Suri,58,Male,Ahmedabad,Engineer,1326489,Frequent Buyer,Electronics,Smartwatch,15,6241.31,87100.12,UPI,Online,2025-09-15,Bronze,Yes,4.5
+CUST0140,Ahana  Babu,56,Female,Chennai,Business Owner,1565691,High Value,Fashion,Jacket,14,7862.27,92083.25,Net Banking,Mobile App,2026-03-02,None,No,2.6
+CUST0141,Raunak Amble,42,Female,Chennai,Designer,2012363,High Value,Fashion,Jeans,13,5005.03,73052.62,Credit Card,Online,2025-12-28,Silver,No,4.8
+CUST0142,Romil Buch,55,Female,Kolkata,Student,1929147,High Value,Fashion,Jeans,7,8591.44,50965.25,Cash,Offline,2026-04-13,Silver,Yes,3.2
+CUST0143,Hiran Hegde,58,Male,Pune,Business Owner,1210233,Frequent Buyer,Beauty,Lipstick,11,7928.11,117330.97,Credit Card,Online,2026-03-31,None,Yes,4.2
+CUST0144,Hunar Lad,33,Female,Bangalore,Teacher,1487236,Frequent Buyer,Beauty,Shampoo,18,16393.67,290675.52,Debit Card,Mobile App,2025-09-18,None,Yes,4.5
+CUST0145,Ritvik Som,50,Female,Bangalore,Teacher,1612490,High Value,Beauty,Face Serum,19,21670.08,512503.4,UPI,Offline,2025-08-20,None,No,2.9
+CUST0146,Krish Guha,41,Male,Kolkata,Business Owner,2394222,High Value,Groceries,Protein Bars,9,19202.34,188923.26,Cash,Offline,2026-03-05,Bronze,Yes,2.8
+CUST0147,Prerak Swaminathan,54,Female,Delhi,Engineer,2497582,High Value,Electronics,Smartphone,22,1688.6,29861.65,Credit Card,Mobile App,2026-02-01,Gold,Yes,2.5
+CUST0148,Adira Lad,52,Female,Chennai,Engineer,2326705,High Value,Beauty,Face Serum,1,13539.21,14172.89,UPI,Mobile App,2026-01-10,Bronze,Yes,3.8
+CUST0149,Taimur Chopra,47,Male,Pune,Doctor,2499431,High Value,Fashion,Jacket,7,15684.63,104462.09,Debit Card,Offline,2025-11-08,Gold,No,4.9
+CUST0150,Kavya Bumb,49,Male,Bangalore,Manager,638131,Regular,Electronics,Smartphone,13,9791.97,144050.37,UPI,Mobile App,2026-05-26,Silver,Yes,3.7
+CUST0151,Nitya Chacko,47,Female,Pune,Engineer,1263710,Frequent Buyer,Fashion,T-Shirt,9,1640.77,12472.28,Debit Card,Mobile App,2025-08-15,Gold,Yes,4.8
+CUST0152,Umang Mander,40,Male,Bangalore,Student,1970574,High Value,Electronics,Headphones,6,14316.98,97929.65,Cash,Mobile App,2025-08-27,Bronze,No,4.4
+CUST0153,Shaan Arora,28,Male,Chennai,Engineer,709723,Regular,Beauty,Lipstick,3,8844.52,33469.52,Net Banking,Offline,2025-12-14,Gold,No,4.5
+CUST0154,Anay Subramaniam,48,Female,Bangalore,Teacher,1874654,High Value,Beauty,Lipstick,22,14853.94,335950.96,Net Banking,Offline,2026-01-24,Gold,Yes,3.2
+CUST0155,Darshit Keer,44,Male,Kolkata,Teacher,1812886,High Value,Electronics,Smartphone,1,23602.53,25180.16,Debit Card,Online,2026-03-24,Gold,Yes,3.6
+CUST0156,Diya Kulkarni,55,Female,Pune,Engineer,675888,Regular,Home & Kitchen,Mixer,20,15152.07,301422.61,Cash,Online,2026-01-01,None,No,4.4
+CUST0157,Uthkarsh Mann,55,Male,Delhi,Designer,1010941,Frequent Buyer,Fashion,Jeans,10,7075.97,62803.54,Credit Card,Offline,2026-01-09,None,No,3.7
+CUST0158,Miraan Dhawan,24,Female,Hyderabad,Business Owner,2379546,High Value,Groceries,Olive Oil,15,3120.82,46006.88,Cash,Offline,2025-07-17,None,No,3.6
+CUST0159,Priyansh Kala,47,Male,Hyderabad,Teacher,1142432,Frequent Buyer,Beauty,Perfume,6,24132.08,199992.46,Debit Card,Mobile App,2025-06-09,None,Yes,3.3
+CUST0160,Biju Buch,37,Female,Chennai,Doctor,1138022,Frequent Buyer,Groceries,Olive Oil,22,19306.64,346656.37,Cash,Mobile App,2026-02-12,None,No,4.6
+CUST0161,Anvi Baral,24,Female,Ahmedabad,Student,1570172,High Value,Fashion,Jeans,22,4276.51,99152.12,Cash,Online,2025-10-13,None,No,3.8
+CUST0162,Veer Sampath,46,Male,Chennai,Doctor,758728,Regular,Fashion,Jeans,6,16351.5,81094.74,Cash,Offline,2025-10-22,Gold,Yes,2.7
+CUST0163,Nishith Buch,34,Male,Ahmedabad,Teacher,1940535,High Value,Beauty,Lipstick,12,24943.72,326162.88,Debit Card,Offline,2026-04-17,Gold,Yes,3.4
+CUST0164,Faiyaz Talwar,41,Female,Bangalore,Analyst,1760877,High Value,Beauty,Face Serum,15,18188.85,292331.65,UPI,Offline,2026-05-08,Gold,Yes,4.6
+CUST0165,Gatik Chaudhari,26,Male,Bangalore,Student,971657,Frequent Buyer,Home & Kitchen,Air Fryer,15,6180.46,96695.94,Credit Card,Online,2025-07-07,None,No,2.6
+CUST0166,Jiya Upadhyay,59,Male,Ahmedabad,Designer,1930895,High Value,Electronics,Laptop,7,7319.45,62623.68,UPI,Mobile App,2026-04-08,Silver,No,3.3
+CUST0167,Kabir Buch,49,Male,Hyderabad,Analyst,1614512,High Value,Groceries,Coffee,20,10117.33,175745.96,Debit Card,Offline,2025-07-18,Silver,No,4.8
+CUST0168,Parinaaz Garde,57,Male,Delhi,Teacher,794347,Regular,Fashion,Jeans,4,4984.59,24246.28,Net Banking,Offline,2025-10-28,Silver,No,3.6
+CUST0169,Charvi Ganesh,51,Male,Delhi,Analyst,1511460,High Value,Fashion,Jacket,11,21128.64,272308.15,Debit Card,Online,2025-09-24,Silver,Yes,4.5
+CUST0170,Riaan Dube,55,Female,Kolkata,Analyst,2043280,High Value,Beauty,Shampoo,6,2525.43,12402.64,Credit Card,Offline,2026-05-14,Bronze,Yes,3.8
+CUST0171,Ahana  Setty,30,Female,Ahmedabad,Doctor,779017,Regular,Home & Kitchen,Vacuum Cleaner,18,20653.97,306698.93,Cash,Mobile App,2026-02-08,None,Yes,4.3
+CUST0172,Neysa Thaman,35,Female,Mumbai,Analyst,1402326,Frequent Buyer,Home & Kitchen,Mixer,15,21699.62,283320.53,Credit Card,Online,2025-08-02,Bronze,No,2.9
+CUST0173,Divyansh Koshy,28,Male,Bangalore,Engineer,1771426,High Value,Groceries,Protein Bars,20,13699.83,272405.27,Debit Card,Offline,2025-08-10,Bronze,Yes,2.8
+CUST0174,Emir Tank,46,Male,Hyderabad,Student,856545,Regular,Fashion,Jacket,23,8391.37,183068.27,Cash,Offline,2026-03-19,Bronze,No,3.4
+CUST0175,Veer Gaba,24,Male,Kolkata,Manager,1847996,High Value,Beauty,Shampoo,11,14757.91,214503.14,UPI,Mobile App,2025-10-08,Bronze,Yes,4.5
+CUST0176,Aarna Devi,45,Male,Kolkata,Business Owner,2374984,High Value,Home & Kitchen,Vacuum Cleaner,10,8775.0,100628.21,Net Banking,Offline,2025-12-06,Gold,Yes,2.7
+CUST0177,Samaira Warrior,49,Male,Pune,Student,2150887,High Value,Beauty,Face Serum,14,5456.8,92679.23,Credit Card,Mobile App,2025-12-27,Silver,No,2.7
+CUST0178,Jiya Bhagat,43,Female,Pune,Teacher,994262,Frequent Buyer,Electronics,Smartwatch,21,7984.98,204518.98,Credit Card,Offline,2025-06-29,Gold,Yes,2.5
+CUST0179,Vaibhav Apte,50,Male,Delhi,Business Owner,2478707,High Value,Beauty,Face Serum,1,17542.13,22634.0,Cash,Mobile App,2026-03-24,None,Yes,3.1
+CUST0180,Pihu Badal,25,Male,Pune,Teacher,1841665,High Value,Home & Kitchen,Cookware,13,19449.78,316537.99,Credit Card,Mobile App,2025-06-18,Silver,Yes,3.8
+CUST0181,Alisha Kashyap,20,Male,Ahmedabad,Teacher,1193619,Frequent Buyer,Fashion,T-Shirt,20,17320.87,455877.51,UPI,Online,2026-03-20,Gold,No,3.4
+CUST0182,Ela Kadakia,47,Female,Delhi,Business Owner,1461686,Frequent Buyer,Electronics,Laptop,18,15224.48,337812.03,Debit Card,Mobile App,2026-05-17,Bronze,Yes,3.8
+CUST0183,Tara Bose,52,Male,Kolkata,Manager,528879,Regular,Fashion,T-Shirt,13,3262.22,46639.12,Net Banking,Online,2025-09-02,Gold,No,4.8
+CUST0184,Mohanlal Roy,28,Female,Kolkata,Teacher,1024651,Frequent Buyer,Beauty,Face Serum,1,14890.41,12035.56,Credit Card,Online,2026-04-30,None,No,4.1
+CUST0185,Reyansh Golla,52,Female,Kolkata,Designer,645727,Regular,Groceries,Olive Oil,9,2548.13,19433.86,Credit Card,Online,2025-08-29,Bronze,No,4.0
+CUST0186,Nayantara Kala,24,Female,Kolkata,Business Owner,542875,Regular,Fashion,Sneakers,14,3341.67,54613.89,UPI,Offline,2025-06-23,Silver,Yes,2.5
+CUST0187,Amira Amble,28,Male,Delhi,Analyst,1754186,High Value,Groceries,Protein Bars,6,9610.8,72073.26,Debit Card,Mobile App,2026-03-31,Gold,No,4.5
+CUST0188,Umang Sunder,37,Male,Hyderabad,Doctor,2380993,High Value,Beauty,Perfume,2,12740.45,29051.58,Debit Card,Online,2026-01-20,Gold,Yes,3.1
+CUST0189,Nitya Hayer,52,Male,Mumbai,Engineer,1325723,Frequent Buyer,Electronics,Smartwatch,12,9883.0,105556.46,UPI,Mobile App,2025-06-29,None,Yes,3.3
+CUST0190,Diya Lad,46,Female,Hyderabad,Doctor,1863670,High Value,Electronics,Smartphone,6,5968.03,39727.9,UPI,Offline,2026-04-25,None,No,4.4
+CUST0191,Shaan Bahl,39,Female,Pune,Analyst,333425,At-Risk,Home & Kitchen,Cookware,10,14313.27,140605.78,Net Banking,Online,2025-10-05,Bronze,No,5.0
+CUST0192,Rhea Toor,32,Male,Delhi,Engineer,2019816,High Value,Electronics,Laptop,18,8987.38,210910.43,UPI,Offline,2026-05-30,None,No,2.8
+CUST0193,Reyansh Badami,53,Male,Kolkata,Analyst,551218,Regular,Fashion,Jeans,3,1575.56,4437.8,Net Banking,Offline,2025-06-06,Bronze,No,4.9
+CUST0194,Pari Chokshi,25,Male,Delhi,Designer,613861,Regular,Groceries,Organic Rice,14,16729.88,205743.22,Debit Card,Offline,2025-12-20,None,No,3.3
+CUST0195,Sahil Hari,37,Male,Pune,Business Owner,870894,Regular,Groceries,Organic Rice,5,3088.61,16520.05,Debit Card,Offline,2026-03-30,Bronze,Yes,3.6
+CUST0196,Ivan Ben,49,Female,Pune,Doctor,961086,Frequent Buyer,Home & Kitchen,Mixer,7,20980.16,146372.98,UPI,Mobile App,2026-01-23,Bronze,No,3.8
+CUST0197,Kaira Randhawa,39,Female,Delhi,Engineer,1996143,High Value,Beauty,Lipstick,4,11820.06,60629.25,Credit Card,Online,2026-05-24,Gold,Yes,2.8
+CUST0198,Ivana Ganesan,45,Female,Pune,Manager,614519,Regular,Electronics,Smartphone,7,22611.15,168733.71,Credit Card,Online,2025-12-12,Gold,Yes,4.9
+CUST0199,Taran Ramaswamy,23,Male,Kolkata,Designer,2380904,High Value,Electronics,Smartwatch,22,10953.27,243951.79,Credit Card,Offline,2026-01-07,None,Yes,2.6
+CUST0200,Kartik Batra,59,Male,Hyderabad,Analyst,2028020,High Value,Groceries,Coffee,2,2649.18,5456.3,Cash,Online,2025-07-05,Silver,Yes,5.0
+CUST0201,Urvi Hans,42,Female,Ahmedabad,Teacher,2407190,High Value,Home & Kitchen,Air Fryer,9,4905.49,43766.48,Credit Card,Online,2026-01-07,Gold,No,3.8
+CUST0202,Dhanuk Sahni,57,Male,Delhi,Doctor,1339587,Frequent Buyer,Fashion,Jeans,18,20498.99,498256.7,UPI,Online,2025-08-09,None,No,4.8
+CUST0203,Tara Mann,31,Male,Bangalore,Teacher,1804845,High Value,Groceries,Organic Rice,23,17663.74,555989.37,Net Banking,Online,2025-08-15,Silver,No,3.9
+CUST0204,Aayush Bail,31,Female,Mumbai,Doctor,535585,Regular,Fashion,Jacket,1,13397.99,10723.89,Net Banking,Online,2026-03-25,Bronze,Yes,4.8
+CUST0205,Kiaan Chadha,40,Male,Mumbai,Student,894134,Regular,Electronics,Headphones,3,9652.97,39533.37,Cash,Mobile App,2026-04-09,Bronze,No,3.3
+CUST0206,Shray Mallick,30,Female,Ahmedabad,Teacher,1030658,Frequent Buyer,Groceries,Protein Bars,8,16805.53,173254.6,Cash,Offline,2025-06-12,Bronze,Yes,2.9
+CUST0207,Manikya Iyengar,20,Female,Mumbai,Student,1634698,High Value,Groceries,Olive Oil,21,14355.98,410613.56,Credit Card,Offline,2026-04-21,Silver,No,5.0
+CUST0208,Ryan Gole,30,Male,Chennai,Analyst,347796,At-Risk,Home & Kitchen,Cookware,8,17482.81,141301.48,UPI,Mobile App,2026-05-30,Gold,No,3.6
+CUST0209,Nehmat Malhotra,46,Male,Kolkata,Analyst,1888435,High Value,Home & Kitchen,Air Fryer,4,20805.77,105962.79,Net Banking,Mobile App,2025-06-13,Silver,Yes,3.6
+CUST0210,Anika Mani,22,Female,Mumbai,Teacher,1395248,Frequent Buyer,Electronics,Smartphone,11,4667.58,52641.07,UPI,Mobile App,2026-04-13,Bronze,No,4.3
+CUST0211,Shray Shenoy,47,Male,Kolkata,Student,524629,Regular,Electronics,Headphones,7,24372.76,178383.63,Net Banking,Mobile App,2025-08-27,Bronze,No,3.2
+CUST0212,Kabir Garde,26,Male,Kolkata,Analyst,944202,Frequent Buyer,Electronics,Headphones,1,10976.35,10720.93,Net Banking,Offline,2026-02-17,Gold,Yes,3.0
+CUST0213,Miraan Divan,60,Female,Pune,Analyst,784479,Regular,Home & Kitchen,Air Fryer,16,12482.87,238996.84,UPI,Mobile App,2025-08-25,None,Yes,3.4
+CUST0214,Ritvik Chahal,44,Female,Delhi,Analyst,487136,At-Risk,Home & Kitchen,Air Fryer,15,6953.32,135824.13,Net Banking,Online,2026-03-14,Gold,Yes,4.2
+CUST0215,Vidur Sule,54,Female,Bangalore,Engineer,1923640,High Value,Groceries,Coffee,18,17333.16,424882.61,Net Banking,Online,2025-09-29,Bronze,Yes,3.5
+CUST0216,Zain Kurian,22,Male,Pune,Analyst,1025106,Frequent Buyer,Fashion,Jacket,7,3591.56,26499.16,Cash,Online,2025-07-13,Silver,No,3.3
+CUST0217,Akarsh Upadhyay,24,Male,Kolkata,Designer,1667874,High Value,Home & Kitchen,Air Fryer,1,19770.49,23207.29,Net Banking,Offline,2026-04-03,None,Yes,2.9
+CUST0218,Vaibhav Mandal,57,Male,Pune,Doctor,1499960,Frequent Buyer,Groceries,Protein Bars,14,6971.35,116423.05,Net Banking,Mobile App,2025-09-30,Gold,Yes,3.2
+CUST0219,Anahi Deol,29,Female,Mumbai,Designer,1690386,High Value,Fashion,Sneakers,24,12142.85,280106.59,Debit Card,Online,2025-12-09,Bronze,No,3.2
+CUST0220,Kashvi Banik,51,Male,Bangalore,Student,1560306,High Value,Beauty,Perfume,9,18355.59,192125.89,UPI,Online,2025-10-16,Silver,No,4.4
+CUST0221,Aarush Vohra,53,Female,Mumbai,Student,575217,Regular,Home & Kitchen,Air Fryer,5,19622.65,109354.25,Net Banking,Online,2026-03-03,Silver,Yes,4.6
+CUST0222,Miraya Sem,35,Male,Ahmedabad,Engineer,1811522,High Value,Fashion,Jeans,12,20675.9,273685.03,UPI,Mobile App,2026-05-15,Silver,No,3.7
+CUST0223,Divij Chanda,48,Male,Ahmedabad,Teacher,1743884,High Value,Fashion,Jeans,24,20856.32,427588.84,UPI,Offline,2026-05-05,Silver,Yes,4.6
+CUST0224,Samarth Loyal,34,Male,Hyderabad,Designer,2452857,High Value,Electronics,Smartphone,16,22832.13,434147.63,Net Banking,Online,2026-02-05,Bronze,No,4.3
+CUST0225,Vaibhav Lad,37,Female,Kolkata,Teacher,2225177,High Value,Home & Kitchen,Cookware,15,7902.55,131859.9,Net Banking,Offline,2025-08-04,Gold,Yes,3.8
+CUST0226,Shaan Bhatt,43,Female,Hyderabad,Doctor,2320557,High Value,Electronics,Headphones,9,16194.57,191938.93,Debit Card,Mobile App,2025-05-31,Bronze,Yes,2.9
+CUST0227,Diya Raja,35,Male,Kolkata,Teacher,886906,Regular,Electronics,Smartwatch,10,6855.94,72065.49,Cash,Mobile App,2026-05-12,Silver,No,4.3
+CUST0228,Aaina Choudhry,34,Female,Chennai,Manager,1012975,Frequent Buyer,Groceries,Olive Oil,10,2891.28,25349.77,Debit Card,Mobile App,2025-08-17,Silver,No,4.1
+CUST0229,Saanvi Sarraf,34,Female,Bangalore,Manager,2063589,High Value,Home & Kitchen,Vacuum Cleaner,9,14846.48,144074.81,UPI,Offline,2026-05-03,Gold,No,4.7
+CUST0230,Jivika Mammen,52,Male,Kolkata,Manager,2032697,High Value,Electronics,Laptop,5,24812.52,124757.59,Net Banking,Offline,2026-03-18,Bronze,Yes,4.4
+CUST0231,Aarush Kannan,51,Female,Delhi,Teacher,543326,Regular,Electronics,Smartwatch,9,5629.87,64051.75,Net Banking,Online,2025-09-22,Gold,Yes,4.0
+CUST0232,Heer Tata,60,Female,Kolkata,Designer,2302361,High Value,Beauty,Face Serum,2,13577.67,33629.05,UPI,Offline,2025-09-01,Silver,Yes,4.2
+CUST0233,Kismat Mannan,60,Male,Bangalore,Teacher,1609009,High Value,Fashion,Sneakers,13,12831.74,164088.41,UPI,Online,2025-12-29,Bronze,No,4.3
+CUST0234,Ishaan Dayal,58,Female,Kolkata,Student,1737525,High Value,Beauty,Perfume,25,5116.44,175091.05,Cash,Online,2026-02-03,Silver,Yes,3.0
+CUST0235,Bhamini Babu,21,Male,Pune,Teacher,456713,At-Risk,Beauty,Perfume,25,13600.97,281931.85,UPI,Mobile App,2026-04-05,Gold,Yes,4.2
+CUST0236,Shlok Dave,46,Female,Kolkata,Doctor,1360061,Frequent Buyer,Beauty,Lipstick,7,17532.2,144593.45,Debit Card,Offline,2025-06-26,Gold,No,4.1
+CUST0237,Manikya Kashyap,28,Female,Pune,Doctor,1485758,Frequent Buyer,Electronics,Smartphone,16,5366.84,78986.97,Debit Card,Mobile App,2026-02-16,Bronze,No,3.2
+CUST0238,Priyansh Kashyap,22,Female,Bangalore,Analyst,1686652,High Value,Fashion,Sneakers,1,16955.01,22789.7,Net Banking,Mobile App,2025-09-20,Silver,Yes,4.4
+CUST0239,Chirag Dey,24,Male,Hyderabad,Business Owner,2215753,High Value,Home & Kitchen,Vacuum Cleaner,15,1726.96,33362.46,UPI,Offline,2025-11-27,Bronze,No,4.3
+CUST0240,Vidur Sarraf,26,Male,Mumbai,Student,1015180,Frequent Buyer,Home & Kitchen,Vacuum Cleaner,15,23899.68,344508.74,UPI,Offline,2025-12-06,Silver,Yes,3.5
+CUST0241,Sana Master,49,Female,Kolkata,Analyst,2068905,High Value,Fashion,Sneakers,5,17556.16,73313.46,Credit Card,Online,2025-10-29,None,No,3.0
+CUST0242,Mamooty Goel,44,Female,Mumbai,Student,2326182,High Value,Beauty,Face Serum,14,11296.85,132534.9,Debit Card,Online,2025-06-04,Silver,No,3.8
+CUST0243,Taimur Yohannan,59,Male,Kolkata,Business Owner,2321359,High Value,Home & Kitchen,Air Fryer,5,21056.31,119495.25,Net Banking,Online,2026-05-25,Silver,No,4.6
+CUST0244,Biju Samra,30,Male,Ahmedabad,Teacher,1310373,Frequent Buyer,Home & Kitchen,Vacuum Cleaner,2,12919.77,29206.36,Cash,Offline,2026-01-30,Gold,No,3.6
+CUST0245,Onkar Sarma,56,Female,Pune,Analyst,2175139,High Value,Home & Kitchen,Mixer,16,18758.35,243306.75,Cash,Offline,2026-05-12,Gold,Yes,4.5
+CUST0246,Kartik Venkataraman,59,Female,Bangalore,Analyst,1729646,High Value,Home & Kitchen,Mixer,8,21185.78,169347.87,Net Banking,Mobile App,2025-09-30,Bronze,No,2.8
+CUST0247,Zain Sidhu,34,Male,Chennai,Teacher,1524667,High Value,Groceries,Protein Bars,23,3104.89,95558.9,Cash,Online,2025-11-02,Gold,No,4.0
+CUST0248,Azad Ramanathan,32,Male,Kolkata,Business Owner,2216989,High Value,Fashion,Jeans,4,19050.16,63086.53,Net Banking,Online,2025-10-12,None,Yes,4.9
+CUST0249,Keya Chatterjee,20,Male,Kolkata,Analyst,2432102,High Value,Fashion,Jacket,24,20473.48,423620.4,Net Banking,Mobile App,2025-12-17,None,No,4.9
+CUST0250,Zoya Khatri,35,Female,Kolkata,Teacher,1533853,High Value,Beauty,Lipstick,5,10612.26,64735.24,Net Banking,Offline,2025-06-05,Bronze,Yes,3.0
+CUST0251,Shalv Gopal,59,Female,Chennai,Student,1045800,Frequent Buyer,Groceries,Protein Bars,23,3327.43,77398.96,Cash,Mobile App,2025-08-11,None,No,4.7
+CUST0252,Eva Deol,47,Male,Pune,Engineer,1897485,High Value,Fashion,Sneakers,22,1886.82,39857.4,Credit Card,Offline,2025-06-15,Bronze,Yes,4.6
+CUST0253,Khushi Devi,38,Male,Mumbai,Teacher,2198318,High Value,Electronics,Laptop,24,16354.43,405589.34,Net Banking,Mobile App,2026-01-03,Gold,No,3.5
+CUST0254,Saanvi Kunda,40,Male,Mumbai,Manager,1151809,Frequent Buyer,Groceries,Coffee,8,22831.42,223341.96,Debit Card,Mobile App,2025-08-24,Silver,Yes,3.2
+CUST0255,Farhan Sarma,31,Male,Delhi,Student,2455229,High Value,Electronics,Smartwatch,2,10998.44,24943.56,Credit Card,Online,2025-08-04,Bronze,Yes,3.3
+CUST0256,Samarth Som,29,Male,Delhi,Teacher,513303,Regular,Groceries,Protein Bars,16,19852.75,358968.25,UPI,Mobile App,2025-12-19,Silver,Yes,3.8
+CUST0257,Aradhya Sule,52,Male,Kolkata,Designer,685647,Regular,Home & Kitchen,Cookware,7,16751.69,117102.34,Debit Card,Online,2025-07-18,None,Yes,2.8
+CUST0258,Uthkarsh Basak,42,Female,Bangalore,Business Owner,467257,At-Risk,Home & Kitchen,Air Fryer,4,9953.96,44758.67,Debit Card,Online,2025-09-08,Bronze,No,3.7
+CUST0259,Vihaan Buch,38,Male,Chennai,Doctor,702470,Regular,Fashion,Sneakers,21,2104.06,53119.57,Credit Card,Mobile App,2025-10-25,Gold,Yes,3.8
+CUST0260,Kavya Khurana,47,Male,Delhi,Engineer,2226130,High Value,Home & Kitchen,Mixer,3,2294.58,6242.14,Debit Card,Mobile App,2026-04-24,Silver,No,3.5
+CUST0261,Tiya Thakkar,48,Female,Kolkata,Teacher,370845,At-Risk,Beauty,Face Serum,18,644.52,14294.86,UPI,Mobile App,2025-08-04,Gold,Yes,3.4
+CUST0262,Hridaan De,52,Male,Hyderabad,Manager,662829,Regular,Home & Kitchen,Air Fryer,13,10180.27,158340.26,Cash,Online,2025-08-30,Silver,Yes,4.4
+CUST0263,Parinaaz Dixit,54,Female,Delhi,Manager,1865022,High Value,Electronics,Laptop,4,1523.44,6969.01,Cash,Mobile App,2025-08-23,Gold,No,3.0
+CUST0264,Emir Rama,42,Male,Kolkata,Student,975091,Frequent Buyer,Fashion,Jacket,20,20951.33,384077.99,Credit Card,Mobile App,2025-08-13,Gold,No,4.1
+CUST0265,Aarush Chandra,24,Female,Pune,Manager,711890,Regular,Fashion,T-Shirt,11,9249.89,122381.14,Credit Card,Online,2026-01-05,Gold,Yes,3.3
+CUST0266,Badal Khatri,48,Female,Hyderabad,Student,1828796,High Value,Home & Kitchen,Air Fryer,6,618.38,3516.25,Credit Card,Mobile App,2025-07-06,None,No,4.6
+CUST0267,Kismat Kala,28,Female,Ahmedabad,Analyst,2167966,High Value,Home & Kitchen,Vacuum Cleaner,16,14015.96,203054.73,Net Banking,Online,2026-01-07,Silver,Yes,3.2
+CUST0268,Jivika Baral,60,Male,Pune,Engineer,2427260,High Value,Electronics,Smartwatch,25,14955.89,502436.45,Net Banking,Offline,2025-08-25,None,Yes,3.4
+CUST0269,Anika Loke,34,Female,Delhi,Analyst,2401862,High Value,Groceries,Organic Rice,13,9414.71,98690.78,Credit Card,Mobile App,2025-06-14,Silver,Yes,3.6
+CUST0270,Hansh Dass,31,Male,Ahmedabad,Teacher,469533,At-Risk,Fashion,T-Shirt,8,2040.1,16674.33,UPI,Mobile App,2026-02-14,Bronze,No,3.7
+CUST0271,Himmat Khare,49,Male,Mumbai,Teacher,732957,Regular,Groceries,Protein Bars,24,6951.24,187952.08,Credit Card,Offline,2025-06-30,None,No,4.0
+CUST0272,Nishith Savant,24,Female,Kolkata,Business Owner,2465820,High Value,Beauty,Perfume,12,12428.11,162450.22,Net Banking,Online,2025-09-16,Silver,No,2.9
+CUST0273,Mohanlal Vora,24,Female,Bangalore,Student,1083939,Frequent Buyer,Fashion,Jeans,20,18073.92,314847.01,Credit Card,Offline,2025-12-12,Gold,No,4.2
+CUST0274,Sara Amble,50,Male,Delhi,Designer,394145,At-Risk,Fashion,Sneakers,5,14550.42,65235.17,Net Banking,Online,2025-08-10,Silver,Yes,2.9
+CUST0275,Ojas Mane,31,Female,Mumbai,Manager,659655,Regular,Fashion,T-Shirt,20,24823.01,655516.83,Credit Card,Online,2025-11-01,Silver,Yes,4.1
+CUST0276,Yuvraj  Agrawal,52,Female,Delhi,Teacher,2201991,High Value,Groceries,Organic Rice,8,9766.18,68701.4,UPI,Online,2025-09-05,None,Yes,4.0
+CUST0277,Hridaan Raman,31,Female,Mumbai,Doctor,690867,Regular,Beauty,Lipstick,20,13712.51,219597.65,Cash,Mobile App,2025-10-27,Bronze,Yes,4.2
+CUST0278,Aarav Ranganathan,47,Male,Ahmedabad,Designer,1770178,High Value,Groceries,Organic Rice,14,3780.14,57488.32,Credit Card,Online,2026-01-05,None,No,3.0
+CUST0279,Shanaya Sankar,20,Male,Mumbai,Designer,1161588,Frequent Buyer,Home & Kitchen,Air Fryer,12,3111.29,39412.94,Net Banking,Offline,2026-01-17,None,No,4.0
+CUST0280,Aarush Dora,45,Male,Kolkata,Analyst,1049604,Frequent Buyer,Home & Kitchen,Air Fryer,9,24718.45,255077.5,Cash,Mobile App,2026-03-21,Gold,Yes,3.6
+CUST0281,Zeeshan Dey,30,Male,Bangalore,Designer,1719511,High Value,Groceries,Organic Rice,6,10033.04,71125.78,UPI,Online,2025-10-01,None,Yes,2.7
+CUST0282,Siya Raja,34,Female,Pune,Engineer,1911980,High Value,Beauty,Perfume,23,24106.48,462675.43,Credit Card,Mobile App,2025-09-19,None,Yes,3.0
+CUST0283,Aayush Bava,53,Female,Bangalore,Engineer,2441392,High Value,Groceries,Olive Oil,20,4652.33,76450.5,Credit Card,Mobile App,2026-05-30,Silver,Yes,5.0
+CUST0284,Mamooty Golla,45,Female,Kolkata,Designer,1140162,Frequent Buyer,Groceries,Organic Rice,24,17738.74,575376.52,Net Banking,Offline,2025-08-17,Bronze,No,4.9
+CUST0285,Sahil Das,37,Male,Bangalore,Analyst,1994316,High Value,Groceries,Organic Rice,9,4788.35,47565.96,Net Banking,Online,2025-09-15,Bronze,No,4.9
+CUST0286,Ehsaan Chokshi,52,Female,Hyderabad,Analyst,1881589,High Value,Groceries,Coffee,25,6460.19,162117.9,Cash,Mobile App,2025-10-07,Gold,No,2.8
+CUST0287,Alisha Reddy,24,Female,Bangalore,Business Owner,1624270,High Value,Beauty,Perfume,17,13623.47,282664.51,Debit Card,Online,2026-01-03,Gold,No,4.2
+CUST0288,Samaira Chhabra,41,Male,Delhi,Analyst,1616477,High Value,Home & Kitchen,Cookware,19,7092.36,184381.12,Credit Card,Offline,2026-02-17,Silver,Yes,4.7
+CUST0289,Romil Kamdar,33,Male,Bangalore,Business Owner,1793287,High Value,Fashion,Sneakers,4,23044.61,111119.94,Cash,Mobile App,2026-05-27,Gold,No,3.4
+CUST0290,Eshani Tandon,40,Female,Hyderabad,Analyst,1067020,Frequent Buyer,Groceries,Protein Bars,13,5941.27,88512.97,UPI,Mobile App,2025-10-26,None,Yes,3.8
+CUST0291,Mahika Bhasin,45,Male,Ahmedabad,Doctor,2473509,High Value,Beauty,Perfume,23,706.26,19565.25,Cash,Mobile App,2026-04-09,Bronze,No,4.0
+CUST0292,Romil Guha,36,Male,Hyderabad,Business Owner,1429980,Frequent Buyer,Beauty,Perfume,12,5005.89,63336.47,Cash,Mobile App,2025-11-21,Bronze,No,3.2
+CUST0293,Saira Majumdar,31,Male,Bangalore,Doctor,1432248,Frequent Buyer,Fashion,T-Shirt,13,5303.55,88252.62,Credit Card,Offline,2026-05-26,Silver,No,3.7
+CUST0294,Kiaan Sani,60,Female,Ahmedabad,Manager,1352661,Frequent Buyer,Groceries,Organic Rice,13,2924.88,34145.24,Credit Card,Offline,2025-09-29,Gold,No,4.4
+CUST0295,Shlok Buch,36,Female,Chennai,Manager,1743428,High Value,Electronics,Smartwatch,4,9101.72,43970.46,Net Banking,Online,2025-08-08,Silver,No,3.4
+CUST0296,Kashvi Raja,52,Female,Ahmedabad,Doctor,1898327,High Value,Groceries,Protein Bars,15,15976.95,212551.51,Credit Card,Mobile App,2025-12-09,None,No,4.6
+CUST0297,Nirvi Ahluwalia,24,Male,Delhi,Teacher,1257215,Frequent Buyer,Home & Kitchen,Vacuum Cleaner,21,7638.23,154064.26,Cash,Offline,2025-10-15,Bronze,No,3.5
+CUST0298,Arnav Sanghvi,31,Male,Delhi,Business Owner,1355484,Frequent Buyer,Electronics,Laptop,6,10227.62,52610.81,Cash,Mobile App,2026-05-03,Gold,No,3.8
+CUST0299,Nayantara Suresh,25,Male,Hyderabad,Student,653627,Regular,Beauty,Perfume,8,6561.21,50941.51,Credit Card,Online,2025-09-03,Silver,Yes,2.6
+CUST0300,Devansh Kadakia,42,Female,Ahmedabad,Analyst,1442588,Frequent Buyer,Groceries,Coffee,5,24253.79,147775.16,Credit Card,Mobile App,2025-07-29,None,No,3.8
+CUST0301,Ojas Andra,60,Female,Chennai,Analyst,1252645,Frequent Buyer,Electronics,Smartwatch,10,9461.69,90442.8,Debit Card,Online,2026-05-30,Silver,No,3.2
+CUST0302,Seher Virk,54,Male,Ahmedabad,Analyst,1556657,High Value,Electronics,Smartwatch,10,15126.59,193326.96,Net Banking,Offline,2026-02-23,None,No,3.5
+CUST0303,Inaaya  Sarma,30,Female,Kolkata,Business Owner,1403019,Frequent Buyer,Electronics,Smartwatch,21,6369.26,168359.81,Net Banking,Mobile App,2025-06-14,Bronze,No,4.1
+CUST0304,Mamooty Thaman,54,Female,Kolkata,Business Owner,587158,Regular,Fashion,Jacket,10,3203.73,34382.62,Cash,Offline,2025-06-06,None,Yes,3.3
+CUST0305,Abram Dass,29,Male,Mumbai,Student,728966,Regular,Home & Kitchen,Vacuum Cleaner,5,18022.3,111401.63,Credit Card,Online,2026-03-14,Gold,No,3.0
+CUST0306,Shaan Shan,46,Female,Ahmedabad,Teacher,2244833,High Value,Electronics,Headphones,3,21166.88,87058.52,UPI,Offline,2025-11-11,Gold,No,3.0
+CUST0307,Lakshit Varma,36,Female,Mumbai,Doctor,1344223,Frequent Buyer,Beauty,Shampoo,8,18571.67,121845.93,Cash,Mobile App,2026-04-12,Silver,No,3.5
+CUST0308,Divyansh Sarin,39,Female,Delhi,Engineer,2484923,High Value,Electronics,Headphones,16,16143.74,237438.04,UPI,Mobile App,2026-02-08,Gold,Yes,4.1
+CUST0309,Ojas Yadav,40,Male,Delhi,Manager,801846,Regular,Beauty,Lipstick,1,24236.46,27839.12,Cash,Mobile App,2025-07-29,Silver,No,4.4
+CUST0310,Nirvi Lala,35,Male,Ahmedabad,Doctor,1719445,High Value,Electronics,Smartphone,12,16292.08,238671.85,UPI,Online,2025-09-23,Silver,No,5.0
+CUST0311,Mamooty Jha,42,Female,Bangalore,Engineer,1884477,High Value,Home & Kitchen,Cookware,9,22517.24,221133.52,Cash,Mobile App,2025-12-31,None,Yes,3.9
+CUST0312,Shamik Batra,54,Female,Chennai,Analyst,1454794,Frequent Buyer,Groceries,Olive Oil,3,13512.87,43361.33,Debit Card,Mobile App,2025-11-24,None,Yes,4.4
+CUST0313,Trisha Sridhar,52,Female,Delhi,Engineer,1827042,High Value,Groceries,Olive Oil,11,18164.59,238768.27,Net Banking,Offline,2026-02-22,None,Yes,4.0
+CUST0314,Suhana Gour,40,Female,Chennai,Doctor,703728,Regular,Groceries,Organic Rice,2,20962.24,36804.02,UPI,Online,2026-04-06,None,Yes,2.7
+CUST0315,Ivan Dhillon,56,Female,Ahmedabad,Manager,505880,Regular,Home & Kitchen,Cookware,20,18087.21,292235.65,Credit Card,Mobile App,2025-09-21,Gold,No,4.5
+CUST0316,Ela Suresh,23,Female,Kolkata,Teacher,544528,Regular,Groceries,Protein Bars,17,1496.0,21419.67,Debit Card,Online,2026-02-09,Gold,Yes,4.3
+CUST0317,Gatik Vohra,54,Female,Bangalore,Business Owner,1343387,Frequent Buyer,Groceries,Olive Oil,18,18855.26,356062.61,UPI,Mobile App,2025-08-08,Bronze,No,4.3
+CUST0318,Rhea Sarkar,47,Male,Delhi,Student,1984252,High Value,Groceries,Protein Bars,22,4375.32,134669.39,Cash,Offline,2025-12-20,Bronze,No,3.5
+CUST0319,Badal Batra,60,Female,Chennai,Business Owner,1197279,Frequent Buyer,Beauty,Perfume,12,24060.47,308503.31,Cash,Online,2026-05-13,Bronze,Yes,3.8
+CUST0320,Aradhya Deol,39,Male,Hyderabad,Business Owner,1201032,Frequent Buyer,Home & Kitchen,Mixer,25,20637.53,626262.11,Debit Card,Mobile App,2025-09-11,Silver,Yes,2.6
+CUST0321,Tushar Chandran,42,Male,Delhi,Manager,1839657,High Value,Groceries,Olive Oil,8,6777.97,53149.12,Net Banking,Offline,2025-08-12,Silver,Yes,4.3
+CUST0322,Aarav Char,50,Male,Ahmedabad,Doctor,1559940,High Value,Electronics,Smartwatch,3,19612.99,79616.36,Debit Card,Offline,2025-10-20,None,Yes,4.7
+CUST0323,Vritika Mani,34,Male,Kolkata,Engineer,1578354,High Value,Groceries,Organic Rice,11,13728.28,134361.81,Net Banking,Mobile App,2026-02-06,Silver,Yes,4.2
+CUST0324,Samar Rajagopal,45,Female,Pune,Business Owner,2111669,High Value,Home & Kitchen,Air Fryer,5,3738.63,15880.34,Net Banking,Mobile App,2026-05-05,None,No,2.7
+CUST0325,Advik Keer,52,Female,Delhi,Student,2317135,High Value,Groceries,Olive Oil,16,10185.31,186236.1,Net Banking,Mobile App,2025-09-04,Silver,Yes,2.7
+CUST0326,Jivika Anand,47,Female,Pune,Doctor,2034688,High Value,Beauty,Perfume,12,5167.0,62420.35,UPI,Offline,2026-03-05,Bronze,No,4.1
+CUST0327,Sumer Krishnan,48,Male,Bangalore,Business Owner,1867918,High Value,Fashion,Sneakers,4,18619.75,70444.4,Net Banking,Online,2026-01-03,Gold,No,4.2
+CUST0328,Amani Chadha,27,Female,Ahmedabad,Analyst,395412,At-Risk,Home & Kitchen,Cookware,24,13681.13,302828.25,Net Banking,Offline,2025-08-23,None,Yes,4.2
+CUST0329,Adah Ramakrishnan,21,Female,Mumbai,Manager,1014372,Frequent Buyer,Electronics,Headphones,7,19835.12,162557.78,UPI,Offline,2025-06-29,Gold,Yes,3.5
+CUST0330,Abram Chakrabarti,37,Female,Pune,Engineer,1526815,High Value,Beauty,Lipstick,13,12959.24,206512.91,Debit Card,Offline,2025-07-29,Gold,Yes,3.0
+CUST0331,Mehul Sibal,49,Male,Mumbai,Business Owner,1578958,High Value,Home & Kitchen,Air Fryer,13,18737.57,197555.88,Debit Card,Offline,2025-07-14,Bronze,Yes,5.0
+CUST0332,Badal Bose,52,Female,Mumbai,Manager,1923911,High Value,Electronics,Headphones,8,4216.85,45147.46,Credit Card,Online,2025-11-16,Silver,No,3.1
+CUST0333,Yasmin Kohli,29,Female,Hyderabad,Teacher,2183952,High Value,Groceries,Olive Oil,7,16485.58,132549.49,Credit Card,Online,2025-12-23,Silver,No,5.0
+CUST0334,Ira Choudhry,29,Male,Chennai,Doctor,796552,Regular,Fashion,Jeans,5,18313.45,115307.07,Cash,Offline,2025-12-26,None,No,2.9
+CUST0335,Saanvi Chhabra,32,Male,Delhi,Student,409883,At-Risk,Groceries,Protein Bars,20,14392.56,270161.83,Credit Card,Online,2025-06-13,Gold,No,2.7
+CUST0336,Jayant Reddy,50,Male,Ahmedabad,Teacher,1071653,Frequent Buyer,Beauty,Shampoo,16,3869.06,56702.21,UPI,Offline,2026-05-23,Bronze,No,3.1
+CUST0337,Pihu Shenoy,32,Male,Pune,Student,2142495,High Value,Groceries,Coffee,23,8459.94,209079.97,Credit Card,Offline,2025-11-04,Gold,No,4.3
+CUST0338,Alia Borde,45,Male,Pune,Analyst,2216379,High Value,Electronics,Laptop,17,13677.79,323275.56,UPI,Mobile App,2025-11-13,Gold,Yes,3.2
+CUST0339,Eshani Raman,45,Female,Hyderabad,Analyst,998295,Frequent Buyer,Beauty,Perfume,20,23016.3,558822.77,Credit Card,Offline,2025-07-04,None,Yes,4.3
+CUST0340,Vidur Wagle,27,Male,Delhi,Designer,2034593,High Value,Home & Kitchen,Air Fryer,1,4882.53,5635.36,Credit Card,Offline,2026-04-14,Bronze,No,4.2
+CUST0341,Zain Borde,30,Male,Pune,Doctor,2184913,High Value,Home & Kitchen,Mixer,17,17828.34,374646.75,Net Banking,Mobile App,2026-03-10,None,No,2.6
+CUST0342,Adah Rajagopal,30,Female,Delhi,Student,906527,Frequent Buyer,Fashion,Sneakers,14,8047.52,139490.55,Cash,Offline,2025-07-14,Silver,Yes,4.7
+CUST0343,Akarsh Krishnamurthy,32,Male,Hyderabad,Engineer,2223686,High Value,Beauty,Shampoo,18,20282.64,425250.42,Cash,Online,2026-02-08,None,No,3.5
+CUST0344,Rania Sibal,25,Male,Bangalore,Manager,1170895,Frequent Buyer,Electronics,Laptop,5,1849.07,9332.37,Credit Card,Online,2025-06-23,Bronze,No,4.8
+CUST0345,Eva Dyal,23,Male,Kolkata,Student,976688,Frequent Buyer,Home & Kitchen,Cookware,15,18858.7,287438.61,UPI,Online,2025-12-28,Bronze,No,4.7
+CUST0346,Ivana Jain,24,Female,Pune,Manager,2274748,High Value,Fashion,Sneakers,23,21555.49,494549.28,Cash,Mobile App,2026-02-12,Silver,Yes,2.8
+CUST0347,Hrishita Lalla,60,Male,Ahmedabad,Manager,2091192,High Value,Groceries,Protein Bars,9,13372.09,168129.04,Debit Card,Online,2025-07-20,None,No,3.7
+CUST0348,Akarsh Chopra,31,Male,Hyderabad,Business Owner,306630,At-Risk,Electronics,Smartphone,15,15823.79,206679.77,Credit Card,Mobile App,2025-10-30,None,Yes,3.3
+CUST0349,Samiha Tiwari,55,Male,Mumbai,Business Owner,1481228,Frequent Buyer,Home & Kitchen,Mixer,10,7856.96,88783.35,UPI,Online,2025-06-13,Bronze,No,3.5
+CUST0350,Yashvi Bora,56,Male,Delhi,Business Owner,1686279,High Value,Home & Kitchen,Air Fryer,16,20032.73,380587.04,Cash,Online,2025-07-13,None,No,3.7
+CUST0351,Dishani Shetty,46,Male,Hyderabad,Teacher,378510,At-Risk,Fashion,Jeans,12,2122.22,22654.69,UPI,Offline,2025-11-19,Silver,No,3.0
+CUST0352,Lagan Sachdev,27,Female,Chennai,Engineer,1438742,Frequent Buyer,Beauty,Face Serum,16,21987.69,359876.97,Debit Card,Online,2025-09-04,Bronze,Yes,2.8
+CUST0353,Amira Saini,22,Male,Pune,Analyst,2422295,High Value,Electronics,Smartwatch,17,4274.91,72969.22,Cash,Mobile App,2025-09-04,Bronze,No,2.9
+CUST0354,Nitara Bala,26,Male,Bangalore,Engineer,2226730,High Value,Beauty,Face Serum,1,8119.04,6709.72,Net Banking,Online,2025-12-11,None,Yes,2.8
+CUST0355,Anay Sanghvi,39,Male,Hyderabad,Business Owner,1645869,High Value,Fashion,Jacket,10,7277.91,72159.74,Cash,Mobile App,2026-03-31,Bronze,Yes,2.9
+CUST0356,Vivaan Deol,27,Male,Pune,Business Owner,1769340,High Value,Groceries,Protein Bars,9,3968.14,43663.47,Debit Card,Mobile App,2026-01-25,Silver,Yes,3.3
+CUST0357,Samarth Kota,41,Female,Mumbai,Student,421604,At-Risk,Beauty,Face Serum,4,9898.19,33720.04,Cash,Online,2025-06-04,None,No,3.3
+CUST0358,Dhanuk Goswami,32,Male,Ahmedabad,Student,689718,Regular,Beauty,Face Serum,15,8104.6,144260.0,Cash,Offline,2026-02-01,Silver,Yes,4.7
+CUST0359,Charvi Mane,59,Female,Chennai,Designer,1069038,Frequent Buyer,Home & Kitchen,Vacuum Cleaner,15,12443.91,156647.51,UPI,Offline,2025-09-27,None,Yes,3.2
+CUST0360,Abram Vasa,42,Male,Pune,Designer,748712,Regular,Home & Kitchen,Mixer,10,13552.27,141010.0,Cash,Online,2025-07-17,Silver,Yes,4.9
+CUST0361,Alisha Date,44,Male,Chennai,Business Owner,2108367,High Value,Beauty,Perfume,18,17506.26,284815.0,UPI,Mobile App,2025-05-31,None,Yes,4.0
+CUST0362,Pihu Kadakia,49,Female,Pune,Analyst,1038927,Frequent Buyer,Home & Kitchen,Air Fryer,3,15157.35,55080.53,Net Banking,Offline,2025-12-14,None,Yes,2.7
+CUST0363,Rasha Mann,28,Male,Delhi,Student,2199912,High Value,Groceries,Protein Bars,13,15581.52,216393.75,Credit Card,Mobile App,2025-12-19,Bronze,No,4.8
+CUST0364,Tiya Raju,47,Female,Pune,Engineer,2440872,High Value,Beauty,Lipstick,10,2029.06,27202.5,UPI,Online,2025-06-04,Bronze,Yes,4.7
+CUST0365,Shamik Sinha,21,Male,Kolkata,Designer,1634322,High Value,Beauty,Shampoo,13,11162.16,134475.96,Credit Card,Offline,2026-03-20,Silver,No,4.6
+CUST0366,Aarush Sachar,43,Female,Delhi,Manager,826591,Regular,Fashion,Sneakers,3,16385.54,43572.31,Cash,Mobile App,2025-10-19,Silver,Yes,2.8
+CUST0367,Kavya Khalsa,46,Female,Kolkata,Student,2205868,High Value,Groceries,Coffee,18,20591.75,382078.25,Credit Card,Online,2025-10-25,Gold,No,4.6
+CUST0368,Vaibhav Devi,35,Female,Kolkata,Teacher,440349,At-Risk,Electronics,Smartwatch,23,9530.18,251670.22,UPI,Online,2025-09-03,Bronze,No,3.8
+CUST0369,Biju Khare,53,Male,Bangalore,Analyst,627499,Regular,Groceries,Protein Bars,20,1792.97,36079.14,UPI,Offline,2025-10-10,None,No,3.6
+CUST0370,Armaan Bobal,38,Female,Delhi,Engineer,1575365,High Value,Groceries,Protein Bars,2,15917.85,36511.88,Net Banking,Online,2025-06-28,Bronze,Yes,3.2
+CUST0371,Vritika Swaminathan,25,Male,Pune,Manager,1357178,Frequent Buyer,Fashion,Jeans,9,21517.53,156576.53,UPI,Mobile App,2026-03-02,Silver,No,3.4
+CUST0372,Urvi Golla,31,Female,Bangalore,Analyst,1058368,Frequent Buyer,Groceries,Organic Rice,11,24609.76,373686.44,Net Banking,Online,2025-09-19,None,No,3.1
+CUST0373,Vidur Sanghvi,48,Male,Bangalore,Teacher,527858,Regular,Home & Kitchen,Mixer,2,4606.21,9573.98,Debit Card,Offline,2025-08-31,Silver,No,4.2
+CUST0374,Nitya Sankaran,44,Female,Hyderabad,Student,2123407,High Value,Electronics,Headphones,15,9859.1,146320.85,Net Banking,Mobile App,2026-05-09,Gold,No,4.9
+CUST0375,Divit Varma,47,Female,Chennai,Manager,1420247,Frequent Buyer,Electronics,Headphones,21,14812.33,334906.31,Credit Card,Mobile App,2025-06-20,Silver,No,4.2
+CUST0376,Abram Ranganathan,31,Female,Mumbai,Engineer,585011,Regular,Electronics,Smartwatch,4,13368.97,64775.32,Debit Card,Online,2026-01-05,Bronze,Yes,2.6
+CUST0377,Ishaan Kale,59,Male,Mumbai,Business Owner,810824,Regular,Electronics,Smartphone,20,3682.73,87931.57,Net Banking,Online,2026-04-04,Silver,No,3.2
+CUST0378,Mahika Ramaswamy,24,Female,Hyderabad,Designer,1656455,High Value,Home & Kitchen,Cookware,25,2312.93,73219.47,Cash,Offline,2025-12-11,Gold,No,4.9
+CUST0379,Ryan Kaul,36,Male,Ahmedabad,Doctor,2362430,High Value,Fashion,T-Shirt,6,16314.34,84677.13,Net Banking,Offline,2026-02-08,Gold,No,4.3
+CUST0380,Kiaan Sibal,26,Male,Pune,Doctor,1351077,Frequent Buyer,Beauty,Face Serum,16,4146.93,78572.79,UPI,Mobile App,2025-11-12,Bronze,Yes,4.3
+CUST0381,Divij Saini,45,Male,Ahmedabad,Analyst,2128958,High Value,Beauty,Face Serum,18,6033.25,111927.51,Cash,Online,2025-08-13,Bronze,No,4.2
+CUST0382,Sumer Bhandari,45,Male,Pune,Teacher,1726326,High Value,Electronics,Smartwatch,25,19279.45,572925.27,Credit Card,Mobile App,2026-05-10,None,Yes,3.2
+CUST0383,Tanya Rattan,44,Male,Chennai,Analyst,655939,Regular,Beauty,Lipstick,5,1374.61,5603.04,Net Banking,Online,2025-09-22,None,Yes,4.5
+CUST0384,Divij Bhatt,39,Female,Ahmedabad,Engineer,455368,At-Risk,Home & Kitchen,Mixer,11,19800.57,179840.18,UPI,Online,2025-06-30,None,Yes,4.4
+CUST0385,Saanvi Mannan,34,Male,Mumbai,Student,2350573,High Value,Electronics,Smartwatch,20,1622.14,39605.46,Credit Card,Online,2026-03-03,Gold,No,4.6
+CUST0386,Jiya Gade,26,Female,Delhi,Doctor,745985,Regular,Electronics,Smartwatch,20,20079.79,374425.24,Credit Card,Offline,2025-12-09,None,No,2.8
+CUST0387,Alia Andra,56,Male,Chennai,Business Owner,491203,At-Risk,Groceries,Olive Oil,11,2048.94,21734.53,Cash,Online,2025-06-08,Bronze,Yes,3.6
+CUST0388,Lavanya Sathe,57,Male,Delhi,Doctor,1877607,High Value,Fashion,Sneakers,16,2477.7,31886.39,UPI,Mobile App,2025-07-01,Bronze,No,4.2
+CUST0389,Jhanvi Gara,50,Male,Bangalore,Student,1436445,Frequent Buyer,Groceries,Coffee,14,6361.72,80578.89,UPI,Mobile App,2026-02-27,None,Yes,4.1
+CUST0390,Bhavin Vaidya,39,Female,Kolkata,Engineer,1288341,Frequent Buyer,Fashion,Sneakers,17,24431.39,486502.11,Net Banking,Mobile App,2026-02-07,None,Yes,3.2
+CUST0391,Sahil Gade,32,Male,Delhi,Analyst,2386728,High Value,Fashion,Jacket,22,23105.49,423134.64,Debit Card,Offline,2026-02-12,None,No,3.3
+CUST0392,Kashvi Deol,49,Male,Pune,Engineer,1037726,Frequent Buyer,Fashion,Sneakers,16,13115.14,176795.38,Credit Card,Mobile App,2025-10-15,Bronze,No,3.0
+CUST0393,Tarini Vora,40,Male,Pune,Teacher,1255387,Frequent Buyer,Electronics,Laptop,24,10608.59,234230.92,Credit Card,Online,2025-10-01,None,Yes,4.7
+CUST0394,Alisha Koshy,29,Male,Ahmedabad,Student,1924581,High Value,Home & Kitchen,Cookware,15,18135.62,320786.29,Debit Card,Online,2025-12-10,Silver,Yes,4.2
+CUST0395,Manjari Rama,23,Female,Delhi,Doctor,2252592,High Value,Beauty,Shampoo,6,19128.32,106955.48,Debit Card,Mobile App,2026-03-11,Silver,Yes,2.7
+CUST0396,Prisha Walla,53,Female,Bangalore,Analyst,2240968,High Value,Home & Kitchen,Mixer,24,10988.7,349060.65,Credit Card,Offline,2025-10-20,Silver,Yes,4.8
+CUST0397,Samaira Baria,20,Female,Mumbai,Engineer,2274060,High Value,Groceries,Organic Rice,14,13512.48,205739.16,UPI,Offline,2025-09-19,Silver,Yes,3.9
+CUST0398,Chirag Chand,20,Female,Bangalore,Student,1803262,High Value,Home & Kitchen,Cookware,21,24974.32,424581.42,Debit Card,Online,2025-06-04,None,Yes,4.9
+CUST0399,Kismat Shetty,49,Male,Kolkata,Student,1853656,High Value,Beauty,Face Serum,21,2232.12,62627.2,Debit Card,Mobile App,2026-05-14,Bronze,No,4.4
+CUST0400,Prisha Zachariah,59,Male,Pune,Teacher,529896,Regular,Groceries,Protein Bars,2,3218.68,6561.95,Net Banking,Online,2025-11-24,Bronze,Yes,4.1
+CUST0401,Yuvraj  Tella,24,Male,Delhi,Teacher,1300898,Frequent Buyer,Groceries,Organic Rice,21,12223.09,349986.96,Net Banking,Mobile App,2026-02-12,Silver,No,3.4
+CUST0402,Hridaan Wali,37,Female,Hyderabad,Engineer,565789,Regular,Home & Kitchen,Vacuum Cleaner,15,12412.56,207788.03,UPI,Offline,2025-06-01,Bronze,No,4.1
+CUST0403,Umang Gill,24,Male,Ahmedabad,Doctor,636259,Regular,Beauty,Lipstick,10,23977.28,202888.16,Credit Card,Offline,2026-04-03,Silver,No,2.9
+CUST0404,Purab Loyal,33,Male,Hyderabad,Designer,853762,Regular,Beauty,Perfume,14,11374.57,188992.45,Debit Card,Online,2026-04-28,Gold,Yes,4.6
+CUST0405,Inaaya  Sathe,53,Female,Kolkata,Teacher,1668628,High Value,Beauty,Shampoo,15,7950.02,104841.59,Debit Card,Online,2026-01-17,Silver,No,3.4
+CUST0406,Kartik Kumer,38,Male,Delhi,Teacher,1492784,Frequent Buyer,Beauty,Lipstick,20,23141.23,567926.19,Debit Card,Online,2026-03-02,Silver,Yes,3.1
+CUST0407,Rhea Yogi,22,Female,Delhi,Analyst,1392226,Frequent Buyer,Home & Kitchen,Cookware,7,14280.94,82053.91,Debit Card,Offline,2026-03-16,Bronze,No,3.8
+CUST0408,Gatik Dube,30,Female,Pune,Engineer,1996857,High Value,Beauty,Lipstick,15,23231.38,311404.55,Net Banking,Mobile App,2025-12-12,Bronze,No,4.7
+CUST0409,Tejas Sarraf,56,Male,Ahmedabad,Teacher,771085,Regular,Beauty,Face Serum,5,17111.2,74444.47,UPI,Offline,2025-07-18,Silver,No,3.4
+CUST0410,Tiya Khare,40,Male,Bangalore,Business Owner,1465711,Frequent Buyer,Fashion,Sneakers,3,13691.1,43836.5,UPI,Mobile App,2025-11-10,Silver,No,3.3
+CUST0411,Parinaaz Keer,58,Male,Chennai,Designer,920530,Frequent Buyer,Beauty,Perfume,13,9634.36,121588.25,Debit Card,Offline,2025-10-14,Gold,Yes,4.3
+CUST0412,Renee Verma,48,Female,Ahmedabad,Manager,986986,Frequent Buyer,Beauty,Shampoo,5,20970.03,121496.31,Credit Card,Online,2025-12-26,None,No,2.7
+CUST0413,Shanaya Kara,57,Female,Pune,Engineer,2017402,High Value,Home & Kitchen,Air Fryer,6,14117.44,103860.44,Credit Card,Online,2026-02-24,None,No,3.9
+CUST0414,Kiaan Bawa,22,Female,Hyderabad,Analyst,2243857,High Value,Fashion,Sneakers,1,4273.59,4188.55,Cash,Online,2025-06-30,Bronze,No,2.9
+CUST0415,Miraya Malhotra,35,Male,Pune,Manager,2368002,High Value,Electronics,Headphones,19,12271.9,247538.72,Debit Card,Mobile App,2025-06-13,None,Yes,3.4
+CUST0416,Umang Gulati,56,Male,Hyderabad,Student,545410,Regular,Fashion,Jeans,15,22018.77,291076.61,Credit Card,Online,2026-01-11,Bronze,No,4.1
+CUST0417,Kanav Bobal,42,Male,Hyderabad,Manager,622234,Regular,Groceries,Olive Oil,25,15886.73,499960.81,Net Banking,Online,2025-08-25,Bronze,No,4.6
+CUST0418,Nitya Mammen,39,Female,Chennai,Doctor,1774840,High Value,Fashion,Sneakers,5,13195.18,67546.69,Cash,Offline,2025-12-07,Silver,Yes,3.0
+CUST0419,Kaira Raju,52,Male,Bangalore,Doctor,2050477,High Value,Beauty,Face Serum,4,20561.7,111365.94,Cash,Offline,2025-12-22,Bronze,Yes,4.5
+CUST0420,Sahil De,58,Female,Delhi,Manager,420626,At-Risk,Electronics,Laptop,5,21491.97,95146.63,Credit Card,Offline,2026-03-27,Silver,Yes,5.0
+CUST0421,Kavya Kari,47,Male,Pune,Engineer,2331112,High Value,Beauty,Face Serum,7,3141.53,28056.48,Net Banking,Mobile App,2026-04-30,None,Yes,4.8
+CUST0422,Adah Gupta,22,Male,Hyderabad,Engineer,704765,Regular,Electronics,Laptop,19,22578.78,390759.95,Debit Card,Online,2026-04-14,Silver,No,4.9
+CUST0423,Kiara Kapadia,42,Female,Delhi,Business Owner,2417742,High Value,Groceries,Organic Rice,4,20579.87,103553.5,Net Banking,Online,2026-02-21,Bronze,Yes,4.8
+CUST0424,Tarini Golla,54,Male,Pune,Business Owner,2414748,High Value,Beauty,Perfume,23,14939.82,365538.38,UPI,Online,2025-11-30,None,No,3.0
+CUST0425,Jayant Khurana,34,Female,Pune,Teacher,818480,Regular,Beauty,Face Serum,17,3829.85,81863.78,Debit Card,Mobile App,2026-05-10,Gold,No,3.7
+CUST0426,Tara Banerjee,44,Female,Ahmedabad,Manager,2162085,High Value,Fashion,T-Shirt,10,24631.58,260300.87,UPI,Offline,2025-06-17,Bronze,Yes,2.5
+CUST0427,Dhruv Bhandari,51,Male,Kolkata,Analyst,2492204,High Value,Electronics,Smartphone,5,10172.88,61903.11,UPI,Mobile App,2026-03-05,Gold,No,4.9
+CUST0428,Chirag Som,41,Male,Kolkata,Doctor,1276726,Frequent Buyer,Beauty,Shampoo,9,19238.02,218087.0,Net Banking,Offline,2025-07-05,None,No,3.7
+CUST0429,Lagan Anne,58,Female,Ahmedabad,Manager,918131,Frequent Buyer,Beauty,Face Serum,4,6641.9,29180.9,Credit Card,Online,2026-04-10,Gold,Yes,3.7
+CUST0430,Myra Sandal,21,Male,Kolkata,Teacher,940623,Frequent Buyer,Home & Kitchen,Mixer,25,2374.67,74265.78,Cash,Offline,2026-02-16,Bronze,No,3.7
+CUST0431,Urvi Dey,36,Female,Mumbai,Engineer,2105255,High Value,Electronics,Smartwatch,15,8206.7,126276.73,Cash,Online,2026-05-14,Silver,No,4.7
+CUST0432,Nitya Magar,30,Female,Kolkata,Student,1610550,High Value,Beauty,Shampoo,25,3179.86,95794.45,Net Banking,Mobile App,2025-08-27,None,No,3.9
+CUST0433,Tushar Som,30,Male,Kolkata,Manager,2374884,High Value,Groceries,Coffee,20,17073.95,430223.4,Debit Card,Offline,2026-04-29,Gold,Yes,2.8
+CUST0434,Aaina Gole,43,Female,Mumbai,Teacher,1896240,High Value,Electronics,Smartwatch,12,24802.67,311667.7,UPI,Mobile App,2026-01-25,Silver,Yes,4.1
+CUST0435,Neysa Badami,57,Male,Pune,Manager,780127,Regular,Home & Kitchen,Cookware,1,13691.21,11260.01,Cash,Mobile App,2025-09-09,None,No,2.6
+CUST0436,Seher Korpal,50,Male,Chennai,Designer,1937040,High Value,Home & Kitchen,Mixer,16,2951.39,56905.95,Debit Card,Offline,2025-09-15,Bronze,Yes,4.0
+CUST0437,Seher Bhalla,43,Female,Bangalore,Analyst,615919,Regular,Groceries,Olive Oil,10,6996.3,68451.25,Net Banking,Offline,2026-02-04,Gold,Yes,4.0
+CUST0438,Shray Gulati,37,Male,Ahmedabad,Designer,1179709,Frequent Buyer,Home & Kitchen,Mixer,21,20681.6,478953.97,Debit Card,Offline,2025-06-25,Bronze,Yes,3.5
+CUST0439,Raghav Bava,36,Female,Delhi,Engineer,2465200,High Value,Fashion,T-Shirt,7,16689.75,151216.04,Cash,Offline,2025-07-08,None,Yes,3.8
+CUST0440,Kiaan Amble,43,Female,Delhi,Business Owner,931128,Frequent Buyer,Home & Kitchen,Air Fryer,14,8307.0,150969.76,UPI,Mobile App,2026-02-15,None,No,4.6
+CUST0441,Shamik Upadhyay,30,Female,Bangalore,Designer,1300271,Frequent Buyer,Electronics,Laptop,7,1178.75,10546.97,Debit Card,Offline,2025-09-24,None,No,4.1
+CUST0442,Oorja Chauhan,22,Male,Delhi,Manager,872231,Regular,Electronics,Headphones,9,16637.43,135600.38,UPI,Mobile App,2025-09-24,Gold,Yes,4.6
+CUST0443,Nirvaan Rajagopalan,25,Female,Hyderabad,Doctor,2007110,High Value,Home & Kitchen,Mixer,13,23607.47,378876.96,Credit Card,Online,2026-04-03,Gold,No,3.7
+CUST0444,Nitara Ravi,25,Male,Pune,Teacher,1681125,High Value,Groceries,Coffee,24,18726.99,611833.26,Credit Card,Online,2026-04-06,Silver,Yes,4.9
+CUST0445,Ira Kara,48,Female,Hyderabad,Engineer,2356712,High Value,Groceries,Protein Bars,23,23743.42,540579.77,Cash,Offline,2025-06-15,Silver,No,4.7
+CUST0446,Anaya Gaba,29,Female,Ahmedabad,Teacher,1592564,High Value,Electronics,Smartphone,24,16724.47,547696.54,Credit Card,Offline,2025-08-21,None,No,4.1
+CUST0447,Ehsaan Cheema,43,Male,Bangalore,Analyst,1929365,High Value,Electronics,Smartwatch,9,7871.76,96477.4,Credit Card,Offline,2026-02-12,Silver,No,4.1
+CUST0448,Gatik Joshi,46,Male,Hyderabad,Doctor,2362305,High Value,Beauty,Shampoo,11,18075.96,263667.23,UPI,Online,2025-06-07,Bronze,Yes,3.4
+CUST0449,Saira Talwar,58,Female,Ahmedabad,Engineer,518518,Regular,Fashion,T-Shirt,21,3834.26,83772.21,Debit Card,Offline,2025-08-09,Gold,Yes,2.9
+CUST0450,Himmat Chana,53,Male,Kolkata,Teacher,2193685,High Value,Beauty,Lipstick,9,4750.24,49413.47,Debit Card,Offline,2026-02-18,Gold,No,3.4
+CUST0451,Siya Bahri,45,Female,Bangalore,Engineer,396343,At-Risk,Groceries,Olive Oil,3,24366.13,67174.48,Credit Card,Online,2025-11-06,None,No,2.9
+CUST0452,Navya Chandra,43,Male,Pune,Engineer,2125188,High Value,Beauty,Shampoo,4,5999.86,22124.78,Debit Card,Offline,2025-09-19,None,Yes,3.6
+CUST0453,Mishti Solanki,33,Male,Hyderabad,Business Owner,2054607,High Value,Fashion,T-Shirt,5,1204.94,8348.29,Credit Card,Mobile App,2025-10-12,Silver,No,4.0
+CUST0454,Samiha Manne,49,Male,Mumbai,Analyst,858701,Regular,Home & Kitchen,Air Fryer,22,5699.33,129159.01,Cash,Mobile App,2025-07-29,Bronze,Yes,2.7
+CUST0455,Shlok Kar,23,Male,Chennai,Business Owner,2275233,High Value,Home & Kitchen,Mixer,1,6714.59,7868.12,Debit Card,Offline,2025-06-21,Bronze,Yes,4.9
+CUST0456,Tanya Verma,55,Male,Delhi,Manager,1012471,Frequent Buyer,Groceries,Coffee,11,22008.47,212836.63,Debit Card,Mobile App,2025-09-01,None,Yes,3.2
+CUST0457,Prerak Bera,40,Male,Delhi,Analyst,1478602,Frequent Buyer,Home & Kitchen,Air Fryer,10,22618.42,216668.59,Debit Card,Mobile App,2025-12-21,None,Yes,3.3
+CUST0458,Vaibhav Bansal,51,Male,Ahmedabad,Engineer,1092387,Frequent Buyer,Fashion,Sneakers,8,4986.96,43173.05,Credit Card,Mobile App,2025-10-03,None,Yes,5.0
+CUST0459,Gatik Deol,51,Male,Ahmedabad,Teacher,2335074,High Value,Beauty,Shampoo,4,21223.04,112068.48,UPI,Offline,2026-04-13,Silver,No,3.0
+CUST0460,Advika Chahal,30,Female,Bangalore,Engineer,1057360,Frequent Buyer,Beauty,Face Serum,8,19322.21,186443.11,Debit Card,Online,2026-01-05,Gold,No,3.4
+CUST0461,Misha Gupta,26,Female,Delhi,Engineer,640003,Regular,Beauty,Shampoo,15,15894.74,229263.6,UPI,Offline,2026-05-08,None,No,4.9
+CUST0462,Aarna Walia,56,Male,Bangalore,Engineer,1486795,Frequent Buyer,Home & Kitchen,Mixer,24,2232.74,73473.59,Cash,Online,2025-11-07,Bronze,Yes,3.1
+CUST0463,Umang Mall,45,Male,Mumbai,Business Owner,983422,Frequent Buyer,Beauty,Shampoo,10,16355.62,224506.97,Credit Card,Online,2025-12-29,None,No,4.3
+CUST0464,Nirvaan Brar,39,Male,Chennai,Doctor,1841225,High Value,Groceries,Olive Oil,16,11413.34,188612.97,Debit Card,Mobile App,2025-07-27,None,Yes,4.4
+CUST0465,Faiyaz Sastry,43,Male,Kolkata,Designer,689849,Regular,Electronics,Headphones,15,17072.78,304381.98,Credit Card,Offline,2025-09-03,Gold,No,3.7
+CUST0466,Ojas Dani,25,Female,Hyderabad,Student,835989,Regular,Home & Kitchen,Cookware,17,10979.43,212990.67,Net Banking,Online,2026-05-07,Gold,No,3.5
+CUST0467,Anahita Butala,49,Female,Chennai,Manager,642966,Regular,Groceries,Organic Rice,4,18642.65,80366.78,Credit Card,Offline,2026-05-07,Gold,No,4.7
+CUST0468,Mamooty Ahluwalia,39,Female,Ahmedabad,Analyst,1411802,Frequent Buyer,Home & Kitchen,Cookware,7,5034.64,43990.28,Net Banking,Offline,2025-06-20,Gold,No,3.8
+CUST0469,Suhana Buch,20,Female,Pune,Engineer,1020310,Frequent Buyer,Beauty,Shampoo,23,10424.74,286435.33,Net Banking,Mobile App,2025-09-23,Bronze,No,4.2
+CUST0470,Abram Gill,45,Female,Pune,Student,866708,Regular,Electronics,Laptop,4,20491.22,99802.03,Credit Card,Online,2026-02-12,None,Yes,4.1
+CUST0471,Trisha Virk,47,Male,Pune,Manager,2243747,High Value,Fashion,T-Shirt,14,1034.51,13029.95,Credit Card,Mobile App,2025-06-05,None,No,3.7
+CUST0472,Ishaan Sandhu,48,Male,Bangalore,Manager,1943048,High Value,Electronics,Headphones,1,3015.26,3945.7,Cash,Offline,2025-09-19,Bronze,Yes,3.7
+CUST0473,Hunar Bhalla,51,Female,Bangalore,Engineer,379774,At-Risk,Beauty,Perfume,18,2056.01,49432.8,Cash,Offline,2026-04-01,None,No,3.6
+CUST0474,Priyansh Rege,47,Male,Delhi,Manager,1106150,Frequent Buyer,Beauty,Perfume,15,6186.53,86471.12,Debit Card,Mobile App,2025-06-28,None,Yes,4.7
+CUST0475,Dhruv Sheth,44,Female,Chennai,Analyst,979585,Frequent Buyer,Groceries,Olive Oil,10,17422.09,148386.58,Cash,Online,2026-03-03,Silver,Yes,4.0
+CUST0476,Dharmajan Deshmukh,26,Female,Ahmedabad,Manager,1284482,Frequent Buyer,Fashion,Sneakers,1,9290.28,8886.01,Credit Card,Online,2025-09-15,Gold,Yes,3.3
+CUST0477,Shalv Chakrabarti,27,Male,Pune,Business Owner,2339963,High Value,Home & Kitchen,Vacuum Cleaner,12,19349.66,293044.47,Net Banking,Offline,2026-03-14,Gold,Yes,4.8
+CUST0478,Renee Kumar,48,Female,Pune,Doctor,727265,Regular,Groceries,Organic Rice,17,3082.57,61729.22,Credit Card,Offline,2026-03-11,Bronze,No,4.4
+CUST0479,Yakshit Ratta,51,Male,Delhi,Teacher,1703445,High Value,Fashion,Sneakers,7,11258.16,82704.12,UPI,Online,2025-09-30,Bronze,No,3.8
+CUST0480,Ahana  Sandal,25,Female,Chennai,Designer,1812648,High Value,Fashion,Jacket,25,18960.93,499162.28,Credit Card,Online,2025-10-23,None,No,4.7
+CUST0481,Dhruv Vyas,53,Female,Mumbai,Analyst,910624,Frequent Buyer,Electronics,Smartphone,3,8788.44,27446.05,Credit Card,Offline,2026-04-29,None,Yes,4.2
+CUST0482,Zoya Venkataraman,29,Male,Hyderabad,Designer,1986122,High Value,Groceries,Protein Bars,24,18696.09,603751.42,UPI,Offline,2025-09-02,Silver,No,3.6
+CUST0483,Jayesh Ratti,33,Female,Chennai,Designer,1127518,Frequent Buyer,Home & Kitchen,Mixer,2,13667.12,28263.5,Credit Card,Mobile App,2025-08-27,Bronze,Yes,2.7
+CUST0484,Shanaya Magar,55,Female,Chennai,Student,398237,At-Risk,Electronics,Headphones,8,20889.61,164169.82,Cash,Mobile App,2026-04-04,Gold,No,3.1
+CUST0485,Lakshay Lad,52,Female,Pune,Engineer,823238,Regular,Beauty,Perfume,19,18553.04,377848.94,Credit Card,Mobile App,2025-08-06,Silver,No,3.2
+CUST0486,Kismat Sarkar,56,Male,Kolkata,Business Owner,741353,Regular,Home & Kitchen,Cookware,25,9351.05,200765.34,Cash,Offline,2026-04-19,Gold,Yes,3.6
+CUST0487,Eshani Dada,28,Female,Bangalore,Analyst,627460,Regular,Home & Kitchen,Air Fryer,19,14194.73,341789.25,Debit Card,Mobile App,2025-09-17,None,No,4.2
+CUST0488,Ayesha Subramanian,51,Female,Delhi,Student,2421419,High Value,Fashion,T-Shirt,23,11713.96,372021.77,Net Banking,Mobile App,2026-03-31,Silver,No,3.7
+CUST0489,Priyansh Ahuja,30,Female,Pune,Designer,762783,Regular,Electronics,Headphones,19,7594.97,160707.01,UPI,Offline,2025-12-25,Bronze,No,3.2
+CUST0490,Ranbir Kannan,21,Male,Delhi,Designer,504057,Regular,Home & Kitchen,Vacuum Cleaner,7,4985.39,43405.66,UPI,Online,2025-08-23,Bronze,Yes,4.7
+CUST0491,Vaibhav Bose,46,Female,Hyderabad,Analyst,1716933,High Value,Beauty,Shampoo,24,20925.24,441783.26,Credit Card,Mobile App,2025-07-09,None,No,4.2
+CUST0492,Misha Ramesh,29,Female,Pune,Designer,1924181,High Value,Fashion,T-Shirt,11,13754.36,208011.65,Cash,Mobile App,2026-01-08,Gold,Yes,4.3
+CUST0493,Anika Amble,56,Female,Pune,Doctor,1107096,Frequent Buyer,Groceries,Organic Rice,19,13282.97,315555.12,Net Banking,Online,2026-03-30,Silver,Yes,3.2
+CUST0494,Saksham Sarraf,33,Male,Ahmedabad,Doctor,1643985,High Value,Beauty,Face Serum,16,21618.37,281543.11,Cash,Online,2025-10-30,Gold,No,3.5
+CUST0495,Veer Tandon,25,Male,Pune,Student,1496851,Frequent Buyer,Fashion,Jacket,9,19323.46,155222.03,Cash,Mobile App,2026-03-05,Gold,No,3.0
+CUST0496,Emir Jaggi,23,Female,Kolkata,Doctor,1642351,High Value,Fashion,T-Shirt,11,6819.39,102389.13,UPI,Online,2026-02-16,Silver,Yes,3.7
+CUST0497,Aayush Wali,52,Female,Pune,Manager,554308,Regular,Home & Kitchen,Air Fryer,18,10473.37,205582.33,Cash,Mobile App,2026-01-31,Gold,No,3.9
+CUST0498,Raghav Gade,57,Male,Bangalore,Student,1577638,High Value,Groceries,Coffee,15,2555.75,45293.49,Credit Card,Online,2025-11-20,Silver,Yes,3.8
+CUST0499,Yakshit Sheth,47,Female,Mumbai,Engineer,2248891,High Value,Groceries,Protein Bars,21,24316.0,408675.14,Cash,Offline,2025-07-28,Bronze,No,5.0
+CUST0500,Vanya Raju,60,Male,Hyderabad,Engineer,977029,Frequent Buyer,Groceries,Organic Rice,10,2698.02,32890.42,Credit Card,Mobile App,2025-08-19,Bronze,No,3.0
